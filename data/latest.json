@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-02T16:18:50+01:00",
-  "generated_label": "mercredi 2 décembre 2026, 16:18",
+  "generated_at": "2026-12-02T16:47:23+01:00",
+  "generated_label": "mercredi 2 décembre 2026, 16:47",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
@@ -549,7 +549,7 @@
         "id": "dxy",
         "nom": "USD (DXY)",
         "etat": "En hausse",
-        "detail": "104,70 · +0,85 % / 5 j",
+        "detail": "104,79 · +0,94 % / 5 j",
         "impact": "negatif",
         "included": true,
         "score_jour": 0,
@@ -557,14 +557,14 @@
         "source": "Yahoo Finance DX-Y.NYB",
         "as_of": "2026-12-02",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
-        "valeur": 104.696,
-        "variation": 0.8534838722195079
+        "valeur": 104.787,
+        "variation": 0.9411473151527232
       },
       {
         "id": "vix",
         "nom": "Sentiment de risque",
         "etat": "Stable",
-        "detail": "18,98 · -32,91 % / 5 j",
+        "detail": "19,35 · -31,60 % / 5 j",
         "impact": "neutre",
         "included": true,
         "score_jour": 0,
@@ -572,14 +572,14 @@
         "source": "Yahoo Finance ^VIX",
         "as_of": "2026-12-02",
         "regle": "Jour et mois : VIX ≥ 20 et en hausse → +1 (risk off, positif pour l'or). VIX ≤ 16 et en baisse → −1. Sinon 0. L'impact est le signe de la somme.",
-        "valeur": 18.98,
-        "variation": -32.909158967828446
+        "valeur": 19.35,
+        "variation": -31.601273399573408
       },
       {
         "id": "reels",
         "nom": "Taux réels US 10 ans",
         "etat": "Stable",
-        "detail": "2,78 % · +1 pb · nominal 5,08 %",
+        "detail": "2,78 % · +1 pb · nominal 5,07 %",
         "impact": "negatif",
         "included": true,
         "score_jour": 0,
@@ -594,7 +594,7 @@
         "id": "nominaux",
         "nom": "Taux US 10 ans",
         "etat": "Stable",
-        "detail": "5,08 % · +3 pb",
+        "detail": "5,07 % · +1 pb",
         "impact": "negatif",
         "included": true,
         "score_jour": 0,
@@ -602,8 +602,8 @@
         "source": "Yahoo Finance ^TNX",
         "as_of": "2026-12-02",
         "regle": "Jour : ±5 pb (hausse du taux nominal = −1 pour l'or). Mois : ±10 pb. Un niveau sans variation n'entre pas dans la moyenne.",
-        "valeur": 5.08,
-        "variation": 0.026000022888183594
+        "valeur": 5.066,
+        "variation": 0.012000083923339844
       },
       {
         "id": "fed",
@@ -1323,7 +1323,7 @@
     },
     {
       "niveau": "attention",
-      "texte": "DXY en mouvement de +0,85 % sur 5 séances."
+      "texte": "DXY en mouvement de +0,94 % sur 5 séances."
     }
   ],
   "sources": {
@@ -1332,11 +1332,11 @@
     "macro": "Yahoo Finance (DXY, VIX, US 10 ans) et FRED (DFII10, T10YIE, DFF, DGS2). Fed et banques : actual Forex Factory s'il est publié, sinon les séries de taux. Géopolitique : dépêches 48 h. Le prix de l'or n'est pas un moteur macro."
   },
   "fetch": {
-    "telechargees": 3,
+    "telechargees": 0,
     "echecs": 1,
     "demandees": 6,
     "minutes": {
-      "fichiers": 2
+      "fichiers": 1
     }
   },
   "notifications": {
