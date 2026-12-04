@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-04T23:08:58+01:00",
-  "generated_label": "vendredi 4 décembre 2026, 23:08",
+  "generated_at": "2026-12-04T23:44:12+01:00",
+  "generated_label": "vendredi 4 décembre 2026, 23:44",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": false,
@@ -540,16 +540,16 @@
         "id": "inflation",
         "nom": "Inflation",
         "etat": "En repli",
-        "detail": "Point mort 10 ans 2,13 % · -17 pb",
+        "detail": "Point mort 10 ans 2,11 % · -15 pb",
         "impact": "neutre",
         "included": true,
         "score_jour": 0,
         "score_mois": 0,
         "source": "FRED T10YIE",
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "regle": "Jour : hausse du point mort > 5 pb → +1, sinon 0 (un repli reste neutre). Mois : seuil 10 pb. L'impact est le signe de la somme.",
-        "valeur": 2.13,
-        "variation": -0.16999999999999993
+        "valeur": 2.11,
+        "variation": -0.1499999999999999
       },
       {
         "id": "banques",
@@ -1112,7 +1112,7 @@
       "ton_bucket": null
     },
     {
-      "titre": "Le dollar recule depuis un sommet de 20 mois après les données sur l’emploi américain",
+      "titre": "Le dollar recule après les données sur l’emploi américain, mais gagne une sixième semaine consécutive",
       "lien": "https://fr.investing.com/news/forex-news/le-dollar-a-un-sommet-de-20-mois-avant-les-chiffres-de-lemploi--les-devises-asiatiques-chutent-3723014",
       "source": "Forex",
       "t": "2026-12-04T06:10+01:00",
@@ -1130,7 +1130,7 @@
       "ton_bucket": "geo"
     },
     {
-      "titre": "L’or rebondit après des données sur l’emploi américain décevantes",
+      "titre": "L’or rebondit après des données sur l’emploi américain inattendument faibles",
       "lien": "https://fr.investing.com/news/commodities-news/lor-maintient-ses-gains-hebdomadaires-grace-a-la-chute-des-cryptos-3722951",
       "source": "Matières premières",
       "t": "2026-12-04T03:32+01:00",
@@ -1204,10 +1204,10 @@
   },
   "fetch": {
     "telechargees": 0,
-    "echecs": 0,
-    "demandees": 6,
+    "echecs": 1,
+    "demandees": 4,
     "minutes": {
-      "fichiers": 2
+      "fichiers": 3
     }
   },
   "notifications": {
