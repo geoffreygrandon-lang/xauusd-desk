@@ -1,20 +1,20 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-08T23:36:43+01:00",
-  "generated_label": "mardi 8 décembre 2026, 23:36",
+  "generated_at": "2026-12-09T00:46:03+01:00",
+  "generated_label": "mercredi 9 décembre 2026, 00:46",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
-    "libelle": "Marché ouvert"
+    "libelle": "Marché censé être ouvert, données en retard"
   },
   "price": {
     "last": 3762.255,
     "time": "2026-12-08T22:00+01:00",
     "time_label": "08/12 22:00",
     "en_cours": false,
-    "change_24h": -18.56,
-    "change_24h_pct": -0.491,
+    "change_24h": -15.37,
+    "change_24h_pct": -0.407,
     "change_jour": -12.485,
     "change_jour_pct": -0.331,
     "granularite": "horaire",
@@ -526,7 +526,7 @@
         "id": "dxy",
         "nom": "USD (DXY)",
         "etat": "Stable",
-        "detail": "104,73 · +0,01 % / 5 j",
+        "detail": "104,75 · +0,03 % / 5 j",
         "impact": "negatif",
         "included": true,
         "score_jour": 0,
@@ -534,8 +534,8 @@
         "source": "Yahoo Finance DX-Y.NYB",
         "as_of": "2026-12-08",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
-        "valeur": 104.731,
-        "variation": 0.010505716945969142
+        "valeur": 104.753,
+        "variation": 0.03150986531991438
       },
       {
         "id": "vix",
@@ -1060,7 +1060,7 @@
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 762,26 $, en baisse de 0,49 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est VENDEUR : achat 42 % contre vente 58 %, écart 16 pts, conviction MODÉRÉE, delta net -19,14. La séance de New York est baissière. Le sens privilégié pour Asie est la VENTE. Le RSI 14 est à 45,5, le prix est en dessous de la moyenne 20, au-dessus de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction modérée (USD (DXY) négatif, Sentiment de risque positif, Taux réels US 10 ans négatif, Taux US 10 ans négatif). Sur 24 h, le plus haut est 3 801,18 $ et le plus bas 3 756,89 $. Dépêches Investing (48 h) : « Le cuivre dépasse les 12.000$ la tonne avant la décision de la Fed » ; « Le dollar canadien se stabilise malgré la pression du pétrole avant les décisions des banques centrales ».",
+  "brief": "L'or spot XAU/USD cote 3 762,26 $, en baisse de 0,41 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est VENDEUR : achat 42 % contre vente 58 %, écart 16 pts, conviction MODÉRÉE, delta net -19,14. La séance de New York est baissière. Le sens privilégié pour Asie est la VENTE. Le RSI 14 est à 45,5, le prix est en dessous de la moyenne 20, au-dessus de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction modérée (USD (DXY) négatif, Sentiment de risque positif, Taux réels US 10 ans négatif, Taux US 10 ans négatif). Sur 24 h, le plus haut est 3 801,18 $ et le plus bas 3 756,89 $. Dépêches Investing (48 h) : « Le cuivre dépasse les 12.000$ la tonne avant la décision de la Fed » ; « Le dollar canadien se stabilise malgré la pression du pétrole avant les décisions des banques centrales ».",
   "news": [
     {
       "titre": "Le cuivre dépasse les 12.000$ la tonne avant la décision de la Fed",
@@ -1155,6 +1155,10 @@
   ],
   "alertes": [
     {
+      "niveau": "attention",
+      "texte": "Marché censé être ouvert, données en retard."
+    },
+    {
       "niveau": "info",
       "texte": "Orderflow VENDEUR, conviction MODÉRÉE, écart 16 pts."
     },
@@ -1169,8 +1173,8 @@
     "macro": "Yahoo Finance (DXY, VIX, US 10 ans) et FRED (DFII10, T10YIE, DFF, DGS2). Fed et banques : actual Forex Factory s'il est publié, sinon les séries de taux. Géopolitique : dépêches 48 h. Le prix de l'or n'est pas un moteur macro."
   },
   "fetch": {
-    "telechargees": 2,
-    "echecs": 1,
+    "telechargees": 0,
+    "echecs": 0,
     "demandees": 6,
     "minutes": {
       "fichiers": 3
