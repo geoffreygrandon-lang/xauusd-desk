@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-10T06:13:00+01:00",
-  "generated_label": "jeudi 10 décembre 2026, 06:13",
+  "generated_at": "2026-12-10T06:56:13+01:00",
+  "generated_label": "jeudi 10 décembre 2026, 06:56",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
@@ -63,16 +63,37 @@
         "nom": "Asie",
         "fenetre": "23:00 – 06:55",
         "jour": "2026-12-10",
-        "statut": "en_cours",
+        "statut": "terminee",
         "debut": "2026-12-09T23:00:00+01:00",
         "fin": "2026-12-10T06:55:00+01:00",
-        "biais": null,
-        "biais_provisoire": "neutre",
-        "score": null,
+        "biais": "neutre",
+        "biais_provisoire": null,
+        "score": -1,
         "variation_pct": -0.9414,
         "range": 88.7199999999998,
         "structure": "plus hauts",
-        "composantes": [],
+        "composantes": [
+          {
+            "nom": "Variation",
+            "points": -1,
+            "detail": "-0,94 % (seuil ±0,15 %)"
+          },
+          {
+            "nom": "Clôture vs ouverture",
+            "points": -1,
+            "detail": "3 796,23 $ contre 3 832,30 $"
+          },
+          {
+            "nom": "Position dans le range",
+            "points": 0,
+            "detail": "48 % du range (seuils 33 % / 67 %)"
+          },
+          {
+            "nom": "Structure",
+            "points": 1,
+            "detail": "plus hauts"
+          }
+        ],
         "bougies": 6,
         "open": 3832.305,
         "high": 3842.645,
@@ -124,11 +145,11 @@
     ]
   },
   "prefere": {
-    "phrase": "SENS PRIVILÉGIÉ POUR ASIE : ACHAT",
-    "session": "Asie",
-    "direction": "ACHAT",
-    "base_session": "New York",
-    "base_biais": "haussière",
+    "phrase": "SENS PRIVILÉGIÉ POUR LONDRES : ATTENDRE",
+    "session": "Londres",
+    "direction": "ATTENDRE",
+    "base_session": "Asie",
+    "base_biais": "neutre",
     "warnings": [
       "Zone neutre : éviter de trader"
     ]
@@ -528,7 +549,7 @@
         "id": "dxy",
         "nom": "USD (DXY)",
         "etat": "En repli",
-        "detail": "104,68 · -0,34 % / 5 j",
+        "detail": "104,65 · -0,37 % / 5 j",
         "impact": "negatif",
         "included": true,
         "score_jour": 0,
@@ -536,8 +557,8 @@
         "source": "Yahoo Finance DX-Y.NYB",
         "as_of": "2026-12-10",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
-        "valeur": 104.683,
-        "variation": -0.3398726724953865
+        "valeur": 104.654,
+        "variation": -0.3674805631661057
       },
       {
         "id": "vix",
@@ -1135,7 +1156,7 @@
       }
     ]
   },
-  "gameplan": "Autour du prix, la demande la plus proche est à 3 792,09 $ (-0,11 %, VWAP jour) et l'offre la plus proche est à 3 800,00 $ (+0,10 %, Rond 3800). Zone de valeur 3 750,00 $ – 3 795,00 $, POC 3 780,00 $ – 3 785,00 $.\n\nSens privilégié ACHAT. Zone d'entrée : le premier paquet de demande, VWAP jour vers 3 792,09 $. Confirmation : rejet du niveau, puis clôture horaire qui repasse au-dessus de la zone, avec un signal orderflow ACHETEUR (actuellement NEUTRE). Objectifs : 3 800,00 $, 3 825,00 $, 3 842,64 $. Rester à plat si la clôture horaire revient dans la zone de valeur. Invalidation : clôture horaire sous 3 782,50 $.",
+  "gameplan": "Autour du prix, la demande la plus proche est à 3 792,09 $ (-0,11 %, VWAP jour) et l'offre la plus proche est à 3 800,00 $ (+0,10 %, Rond 3800). Zone de valeur 3 750,00 $ – 3 795,00 $, POC 3 780,00 $ – 3 785,00 $.\n\nPas de plan directionnel : le sens privilégié est d'attendre, ou la zone d'entrée n'est pas côté prix. On reste à plat tant qu'une clôture horaire ne sort pas de la zone de valeur avec un orderflow qui confirme.",
   "risque": {
     "ouverture": 3832.31,
     "dernier": 3796.23,
@@ -1187,7 +1208,7 @@
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 796,23 $, en hausse de 1,08 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 51 % contre vente 49 %, écart 2 pts, conviction BASSE, delta net +2,98. La séance de New York est haussière. Le sens privilégié pour Asie est l'ACHAT. Le RSI 14 est à 52,7, le prix est au-dessus de la moyenne 20, au-dessus de la moyenne 100. Tendance : Haussière. Le biais macro est baissier, conviction faible (USD (DXY) négatif, Sentiment de risque positif, Taux réels US 10 ans négatif, Taux US 10 ans positif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 852,18 $ et le plus bas 3 717,70 $. Dépêches Investing (48 h) : « Les contrats à terme sur le canola ICE progressent légèrement grâce à la faiblesse du dollar canadien » ; « Les rendements des bons du Trésor américain à court terme progressent après les signaux de la Fed ».",
+  "brief": "L'or spot XAU/USD cote 3 796,23 $, en hausse de 1,08 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 51 % contre vente 49 %, écart 2 pts, conviction BASSE, delta net +2,98. La séance de Asie est neutre. Le sens privilégié pour Londres est d'ATTENDRE. Le RSI 14 est à 52,7, le prix est au-dessus de la moyenne 20, au-dessus de la moyenne 100. Tendance : Haussière. Le biais macro est baissier, conviction faible (USD (DXY) négatif, Sentiment de risque positif, Taux réels US 10 ans négatif, Taux US 10 ans positif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 852,18 $ et le plus bas 3 717,70 $. Dépêches Investing (48 h) : « Les contrats à terme sur le canola ICE progressent légèrement grâce à la faiblesse du dollar canadien » ; « Les rendements des bons du Trésor américain à court terme progressent après les signaux de la Fed ».",
   "news": [
     {
       "titre": "Les contrats à terme sur le canola ICE progressent légèrement grâce à la faiblesse du dollar canadien",
@@ -1274,7 +1295,7 @@
     "macro": "Yahoo Finance (DXY, VIX, US 10 ans) et FRED (DFII10, T10YIE, DFF, DGS2). Fed et banques : actual Forex Factory s'il est publié, sinon les séries de taux. Géopolitique : dépêches 48 h. Le prix de l'or n'est pas un moteur macro."
   },
   "fetch": {
-    "telechargees": 2,
+    "telechargees": 0,
     "echecs": 0,
     "demandees": 6,
     "minutes": {
