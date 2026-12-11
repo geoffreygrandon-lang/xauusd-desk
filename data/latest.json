@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-11T10:26:28+01:00",
-  "generated_label": "vendredi 11 décembre 2026, 10:26",
+  "generated_at": "2026-12-11T10:52:47+01:00",
+  "generated_label": "vendredi 11 décembre 2026, 10:52",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
@@ -547,7 +547,7 @@
         "id": "dxy",
         "nom": "USD (DXY)",
         "etat": "Stable",
-        "detail": "105,11 · +0,20 % / 5 j",
+        "detail": "105,14 · +0,23 % / 5 j",
         "impact": "neutre",
         "included": true,
         "score_jour": 1,
@@ -555,14 +555,14 @@
         "source": "Yahoo Finance DX-Y.NYB",
         "as_of": "2026-12-11",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
-        "valeur": 105.106,
-        "variation": 0.19637872139349832
+        "valeur": 105.138,
+        "variation": 0.22688175304137553
       },
       {
         "id": "vix",
         "nom": "Sentiment de risque",
         "etat": "Aversion (risk off)",
-        "detail": "27,71 · +27,87 % / 5 j",
+        "detail": "27,20 · +25,52 % / 5 j",
         "impact": "positif",
         "included": true,
         "score_jour": 1,
@@ -570,8 +570,8 @@
         "source": "Yahoo Finance ^VIX",
         "as_of": "2026-12-11",
         "regle": "Jour et mois : VIX ≥ 20 et en hausse → +1 (risk off, positif pour l'or). VIX ≤ 16 et en baisse → −1. Sinon 0. L'impact est le signe de la somme.",
-        "valeur": 27.71,
-        "variation": 27.87263030416974
+        "valeur": 27.2,
+        "variation": 25.519153978661464
       },
       {
         "id": "reels",
@@ -1361,7 +1361,7 @@
     },
     {
       "niveau": "important",
-      "texte": "VIX élevé (27,7) : aversion au risque."
+      "texte": "VIX élevé (27,2) : aversion au risque."
     },
     {
       "niveau": "attention",
@@ -1374,11 +1374,11 @@
     "macro": "Yahoo Finance (DXY, VIX, US 10 ans) et FRED (DFII10, T10YIE, DFF, DGS2). Fed et banques : actual Forex Factory s'il est publié, sinon les séries de taux. Géopolitique : dépêches 48 h. Le prix de l'or n'est pas un moteur macro."
   },
   "fetch": {
-    "telechargees": 2,
-    "echecs": 1,
-    "demandees": 6,
+    "telechargees": 0,
+    "echecs": 0,
+    "demandees": 1,
     "minutes": {
-      "fichiers": 1
+      "fichiers": 2
     }
   },
   "notifications": {
