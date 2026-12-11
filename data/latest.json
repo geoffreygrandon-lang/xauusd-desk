@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-11T08:16:16+01:00",
-  "generated_label": "vendredi 11 décembre 2026, 08:16",
+  "generated_at": "2026-12-11T08:48:01+01:00",
+  "generated_label": "vendredi 11 décembre 2026, 08:48",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
@@ -26,14 +26,14 @@
     "conviction": "FAIBLE"
   },
   "confidence": {
-    "score": 27,
+    "score": 31,
     "label": "FAIBLE",
     "conviction": "FAIBLE",
     "direction": "BAISSIER",
     "parts": [
       {
         "label": "Force macro (moteurs avec donnée, jour et mois)",
-        "points": 0,
+        "points": 8,
         "actif": true
       },
       {
@@ -43,13 +43,13 @@
       },
       {
         "label": "Confiance = 0,5 × macro + 0,5 × moyenne technique",
-        "points": 27,
+        "points": 31,
         "actif": true
       }
     ]
   },
   "jauge": {
-    "score": 27,
+    "score": 31,
     "label": "FAIBLE",
     "conviction": "FAIBLE",
     "direction": "BAISSIER"
@@ -538,25 +538,25 @@
     "biais": "BAISSIER"
   },
   "macro": {
-    "biais": "NEUTRE",
+    "biais": "HAUSSIER",
     "conviction": "FAIBLE",
-    "force": 0,
+    "force": 8,
     "derniere_mise_a_jour_manuelle": null,
     "drivers": [
       {
         "id": "dxy",
         "nom": "USD (DXY)",
         "etat": "En hausse",
-        "detail": "105,55 · +0,62 % / 5 j",
-        "impact": "negatif",
+        "detail": "105,37 · +0,45 % / 5 j",
+        "impact": "neutre",
         "included": true,
-        "score_jour": 0,
+        "score_jour": 1,
         "score_mois": -1,
         "source": "Yahoo Finance DX-Y.NYB",
         "as_of": "2026-12-11",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
-        "valeur": 105.548,
-        "variation": 0.6177263924608491
+        "valeur": 105.37,
+        "variation": 0.44804691503000155
       },
       {
         "id": "vix",
@@ -671,8 +671,8 @@
       {
         "id": "macro",
         "nom": "Macro",
-        "direction": "NEUTRE",
-        "force": 0
+        "direction": "HAUSSIER",
+        "force": 8
       },
       {
         "id": "biais",
@@ -702,13 +702,13 @@
       }
     ],
     "label": "ALIGNEMENT PARTIEL",
-    "confiance": 27,
+    "confiance": 31,
     "conviction": "FAIBLE",
     "jauge": "FAIBLE",
     "direction": "BAISSIER",
-    "force_macro": 0,
+    "force_macro": 8,
     "moyenne_technique": 53.2,
-    "macro": "NEUTRE",
+    "macro": "HAUSSIER",
     "biais": "HAUSSIER",
     "orderflow": "BAISSIER",
     "heatmap": "Distribution",
@@ -1272,7 +1272,7 @@
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 664,45 $, en baisse de 2,69 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est VENDEUR : achat 42 % contre vente 58 %, écart 16 pts, conviction MODÉRÉE, delta net -25,43. La séance de Asie est baissière. Le sens privilégié pour Londres est la VENTE. Le RSI 14 est à 33,3, le prix est en dessous de la moyenne 20, en dessous de la moyenne 100. Tendance : Baissière. Le biais macro est neutre, conviction faible (USD (DXY) négatif, Sentiment de risque positif, Taux réels US 10 ans neutre, Taux US 10 ans neutre). Sur 24 h, le plus haut est 3 831,35 $ et le plus bas 3 641,20 $. Dépêches Investing (48 h) : « Les devises asiatiques sous pression alors que le dollar reste proche d’un sommet de 21 mois » ; « Le dollar canadien s’affaiblit alors que la BdC signale une pause ».",
+  "brief": "L'or spot XAU/USD cote 3 664,45 $, en baisse de 2,69 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est VENDEUR : achat 42 % contre vente 58 %, écart 16 pts, conviction MODÉRÉE, delta net -25,43. La séance de Asie est baissière. Le sens privilégié pour Londres est la VENTE. Le RSI 14 est à 33,3, le prix est en dessous de la moyenne 20, en dessous de la moyenne 100. Tendance : Baissière. Le biais macro est haussier, conviction faible (USD (DXY) neutre, Sentiment de risque positif, Taux réels US 10 ans neutre, Taux US 10 ans neutre). Sur 24 h, le plus haut est 3 831,35 $ et le plus bas 3 641,20 $. Dépêches Investing (48 h) : « Les devises asiatiques sous pression alors que le dollar reste proche d’un sommet de 21 mois » ; « Le dollar canadien s’affaiblit alors que la BdC signale une pause ».",
   "news": [
     {
       "titre": "Les devises asiatiques sous pression alors que le dollar reste proche d’un sommet de 21 mois",
@@ -1336,7 +1336,7 @@
     },
     {
       "niveau": "attention",
-      "texte": "DXY en mouvement de +0,62 % sur 5 séances."
+      "texte": "Divergence entre le biais macro et l'orderflow."
     },
     {
       "niveau": "important",
@@ -1353,11 +1353,11 @@
     "macro": "Yahoo Finance (DXY, VIX, US 10 ans) et FRED (DFII10, T10YIE, DFF, DGS2). Fed et banques : actual Forex Factory s'il est publié, sinon les séries de taux. Géopolitique : dépêches 48 h. Le prix de l'or n'est pas un moteur macro."
   },
   "fetch": {
-    "telechargees": 1,
-    "echecs": 1,
+    "telechargees": 0,
+    "echecs": 0,
     "demandees": 6,
     "minutes": {
-      "fichiers": 2
+      "fichiers": 0
     }
   },
   "notifications": {
