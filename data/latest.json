@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-15T15:26:33+01:00",
-  "generated_label": "mardi 15 décembre 2026, 15:26",
+  "generated_at": "2026-12-15T15:49:31+01:00",
+  "generated_label": "mardi 15 décembre 2026, 15:49",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
@@ -547,7 +547,7 @@
         "id": "dxy",
         "nom": "USD (DXY)",
         "etat": "En hausse",
-        "detail": "106,02 · +1,22 % / 5 j",
+        "detail": "105,89 · +1,10 % / 5 j",
         "impact": "negatif",
         "included": true,
         "score_jour": 0,
@@ -555,14 +555,14 @@
         "source": "Yahoo Finance DX-Y.NYB",
         "as_of": "2026-12-15",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
-        "valeur": 106.02,
-        "variation": 1.2220725657849545
+        "valeur": 105.891,
+        "variation": 1.0989125453864852
       },
       {
         "id": "vix",
         "nom": "Sentiment de risque",
         "etat": "Aversion (risk off)",
-        "detail": "23,59 · +8,06 % / 5 j",
+        "detail": "23,88 · +9,39 % / 5 j",
         "impact": "positif",
         "included": true,
         "score_jour": 0,
@@ -570,8 +570,8 @@
         "source": "Yahoo Finance ^VIX",
         "as_of": "2026-12-15",
         "regle": "Jour et mois : VIX ≥ 20 et en hausse → +1 (risk off, positif pour l'or). VIX ≤ 16 et en baisse → −1. Sinon 0. L'impact est le signe de la somme.",
-        "valeur": 23.59,
-        "variation": 8.06230066437418
+        "valeur": 23.88,
+        "variation": 9.390743216789351
       },
       {
         "id": "reels",
@@ -600,8 +600,8 @@
         "source": "Yahoo Finance ^TNX",
         "as_of": "2026-12-15",
         "regle": "Jour : ±5 pb (hausse du taux nominal = −1 pour l'or). Mois : ±10 pb. Un niveau sans variation n'entre pas dans la moyenne.",
-        "valeur": 4.867,
-        "variation": 0.007999420166015625
+        "valeur": 4.871,
+        "variation": 0.01199960708618164
       },
       {
         "id": "fed",
@@ -1239,7 +1239,7 @@
       "ton_bucket": null
     },
     {
-      "titre": "L’or progresse alors que le pétrole recule avant les données d’inflation américaines",
+      "titre": "L’or recule après des données solides sur les prix à la production aux États-Unis",
       "lien": "https://fr.investing.com/news/commodities-news/lor-progresse-alors-que-la-baisse-du-petrole-attenue-les-craintes-dinflation-3736033",
       "source": "Matières premières",
       "t": "2026-12-15T05:42+01:00",
@@ -1308,7 +1308,7 @@
     },
     {
       "niveau": "attention",
-      "texte": "DXY en mouvement de +1,22 % sur 5 séances."
+      "texte": "DXY en mouvement de +1,10 % sur 5 séances."
     },
     {
       "niveau": "attention",
@@ -1321,11 +1321,11 @@
     "macro": "Yahoo Finance (DXY, VIX, US 10 ans) et FRED (DFII10, T10YIE, DFF, DGS2). Fed et banques : actual Forex Factory s'il est publié, sinon les séries de taux. Géopolitique : dépêches 48 h. Le prix de l'or n'est pas un moteur macro."
   },
   "fetch": {
-    "telechargees": 2,
-    "echecs": 1,
+    "telechargees": 0,
+    "echecs": 0,
     "demandees": 6,
     "minutes": {
-      "fichiers": 2
+      "fichiers": 1
     }
   },
   "notifications": {
