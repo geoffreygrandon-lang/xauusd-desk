@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-16T06:11:51+01:00",
-  "generated_label": "mercredi 16 décembre 2026, 06:11",
+  "generated_at": "2026-12-16T07:06:28+01:00",
+  "generated_label": "mercredi 16 décembre 2026, 07:06",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
@@ -13,8 +13,8 @@
     "time": "2026-12-16T06:00+01:00",
     "time_label": "16/12 06:00",
     "en_cours": false,
-    "change_24h": -7.264,
-    "change_24h_pct": -0.197,
+    "change_24h": -6.62,
+    "change_24h_pct": -0.179,
     "change_jour": -14.885,
     "change_jour_pct": -0.402,
     "granularite": "horaire",
@@ -63,16 +63,37 @@
         "nom": "Asie",
         "fenetre": "23:00 – 06:55",
         "jour": "2026-12-16",
-        "statut": "en_cours",
+        "statut": "terminee",
         "debut": "2026-12-15T23:00:00+01:00",
         "fin": "2026-12-16T06:55:00+01:00",
-        "biais": null,
-        "biais_provisoire": "baissière",
-        "score": null,
+        "biais": "baissière",
+        "biais_provisoire": null,
+        "score": -3,
         "variation_pct": -0.4017,
         "range": 35.539999999999964,
         "structure": "plus bas",
-        "composantes": [],
+        "composantes": [
+          {
+            "nom": "Variation",
+            "points": -1,
+            "detail": "-0,40 % (seuil ±0,15 %)"
+          },
+          {
+            "nom": "Clôture vs ouverture",
+            "points": -1,
+            "detail": "3 689,22 $ contre 3 704,11 $"
+          },
+          {
+            "nom": "Position dans le range",
+            "points": 0,
+            "detail": "53 % du range (seuils 33 % / 67 %)"
+          },
+          {
+            "nom": "Structure",
+            "points": -1,
+            "detail": "plus bas"
+          }
+        ],
         "bougies": 6,
         "open": 3704.105,
         "high": 3705.755,
@@ -124,11 +145,11 @@
     ]
   },
   "prefere": {
-    "phrase": "SENS PRIVILÉGIÉ POUR ASIE : ACHAT",
-    "session": "Asie",
-    "direction": "ACHAT",
-    "base_session": "New York",
-    "base_biais": "haussière",
+    "phrase": "SENS PRIVILÉGIÉ POUR LONDRES : VENTE",
+    "session": "Londres",
+    "direction": "VENTE",
+    "base_session": "Asie",
+    "base_biais": "baissière",
     "warnings": [
       "Zone neutre : éviter de trader"
     ]
@@ -528,7 +549,7 @@
         "id": "dxy",
         "nom": "USD (DXY)",
         "etat": "En hausse",
-        "detail": "106,01 · +1,22 % / 5 j",
+        "detail": "106,01 · +1,21 % / 5 j",
         "impact": "negatif",
         "included": true,
         "score_jour": 0,
@@ -536,23 +557,23 @@
         "source": "Yahoo Finance DX-Y.NYB",
         "as_of": "2026-12-16",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
-        "valeur": 106.014,
-        "variation": 1.2163472419126342
+        "valeur": 106.01,
+        "variation": 1.212530359331087
       },
       {
         "id": "vix",
         "nom": "Sentiment de risque",
         "etat": "Aversion (risk off)",
-        "detail": "25,40 · +16,35 % / 5 j",
+        "detail": "25,40 · +5,80 % / 5 j",
         "impact": "positif",
         "included": true,
         "score_jour": 1,
         "score_mois": 1,
         "source": "Yahoo Finance ^VIX",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-14",
         "regle": "Jour et mois : VIX ≥ 20 et en hausse → +1 (risk off, positif pour l'or). VIX ≤ 16 et en baisse → −1. Sinon 0. L'impact est le signe de la somme.",
         "valeur": 25.4,
-        "variation": 16.35364043656004
+        "variation": 5.803956870960978
       },
       {
         "id": "reels",
@@ -579,10 +600,10 @@
         "score_jour": 0,
         "score_mois": 1,
         "source": "Yahoo Finance ^TNX",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-14",
         "regle": "Jour : ±5 pb (hausse du taux nominal = −1 pour l'or). Mois : ±10 pb. Un niveau sans variation n'entre pas dans la moyenne.",
         "valeur": 4.839,
-        "variation": -0.020000457763671875
+        "variation": -0.023999691009521484
       },
       {
         "id": "fed",
@@ -1058,29 +1079,13 @@
       }
     ]
   },
-  "gameplan": "Autour du prix, la demande la plus proche est à 3 675,00 $ (-0,39 %, Rond 3675) et l'offre la plus proche est à 3 689,51 $ (+0,01 %, VWAP jour). Zone de valeur 3 680,00 $ – 3 710,00 $, POC 3 695,00 $ – 3 700,00 $.\n\nSens privilégié ACHAT. Zone d'entrée : le premier paquet de demande, Rond 3675 vers 3 675,00 $. Confirmation : rejet du niveau, puis clôture horaire qui repasse au-dessus de la zone, avec un signal orderflow ACHETEUR (actuellement NEUTRE). Objectifs : 3 689,51 $, 3 697,50 $, 3 700,00 $. Rester à plat si la clôture horaire revient dans la zone de valeur. Invalidation : clôture horaire sous 3 670,22 $.",
+  "gameplan": "Autour du prix, la demande la plus proche est à 3 675,00 $ (-0,39 %, Rond 3675) et l'offre la plus proche est à 3 689,51 $ (+0,01 %, VWAP jour). Zone de valeur 3 680,00 $ – 3 710,00 $, POC 3 695,00 $ – 3 700,00 $.\n\nSens privilégié VENTE. Zone d'entrée : le premier paquet d'offre, VWAP jour vers 3 689,51 $. Confirmation : rejet du niveau, puis clôture horaire qui repasse sous la zone, avec un signal orderflow VENDEUR (actuellement NEUTRE). Objectifs : 3 675,00 $, 3 670,22 $, 3 652,41 $. Rester à plat si la clôture horaire revient dans la zone de valeur. Invalidation : clôture horaire au-dessus de 3 697,50 $.",
   "risque": {
     "ouverture": 3704.11,
     "dernier": 3689.22,
     "variation": -14.89,
     "variation_pct": -0.4,
     "evenements": [
-      {
-        "t": "2026-12-16T05:00+01:00",
-        "heure": "mer. 16 déc. 05:00",
-        "titre": "Core PPI m/m",
-        "pays": "USD",
-        "impact": "haut",
-        "fort": true
-      },
-      {
-        "t": "2026-12-16T05:00+01:00",
-        "heure": "mer. 16 déc. 05:00",
-        "titre": "PPI m/m",
-        "pays": "USD",
-        "impact": "haut",
-        "fort": true
-      },
       {
         "t": "2026-12-16T09:15+01:00",
         "heure": "mer. 16 déc. 09:15",
@@ -1128,14 +1133,39 @@
         "pays": "USD",
         "impact": "haut",
         "fort": true
+      },
+      {
+        "t": "2026-12-17T12:15+01:00",
+        "heure": "jeu. 17 déc. 12:15",
+        "titre": "EU Economic Summit",
+        "pays": "EUR",
+        "impact": "moyen",
+        "fort": false
+      },
+      {
+        "t": "2026-12-17T14:15+01:00",
+        "heure": "jeu. 17 déc. 14:15",
+        "titre": "Main Refinancing Rate",
+        "pays": "EUR",
+        "impact": "haut",
+        "fort": true
       }
     ],
     "gap_weekend": false,
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 689,22 $, en baisse de 0,20 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 49 % contre vente 51 %, écart 2 pts, conviction BASSE, delta net -2,75. La séance de New York est haussière. Le sens privilégié pour Asie est l'ACHAT. Le RSI 14 est à 46,5, le prix est en dessous de la moyenne 20, en dessous de la moyenne 100. Tendance : Baissière. Le biais macro est haussier, conviction faible (USD (DXY) négatif, Sentiment de risque positif, Taux réels US 10 ans neutre, Taux US 10 ans positif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 726,49 $ et le plus bas 3 670,22 $. Dépêches Investing (48 h) : « L’or recule face à un dollar fort et aux anticipations de hausse de la Fed » ; « Le dollar canadien progresse légèrement alors que le billet vert recule ».",
+  "brief": "L'or spot XAU/USD cote 3 689,22 $, en baisse de 0,18 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 49 % contre vente 51 %, écart 2 pts, conviction BASSE, delta net -2,75. La séance de Asie est baissière. Le sens privilégié pour Londres est la VENTE. Le RSI 14 est à 46,5, le prix est en dessous de la moyenne 20, en dessous de la moyenne 100. Tendance : Baissière. Le biais macro est haussier, conviction faible (USD (DXY) négatif, Sentiment de risque positif, Taux réels US 10 ans neutre, Taux US 10 ans positif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 726,49 $ et le plus bas 3 670,22 $. Dépêches Investing (48 h) : « Les devises asiatiques s’affaiblissent face au dollar à son plus haut depuis 21 mois » ; « L’or recule face à un dollar fort et aux anticipations de hausse de la Fed ».",
   "news": [
+    {
+      "titre": "Les devises asiatiques s’affaiblissent face au dollar à son plus haut depuis 21 mois",
+      "lien": "https://fr.investing.com/news/forex-news/les-devises-asiatiques-saffaiblissent-face-au-dollar-a-son-plus-haut-depuis-21-mois-3737723",
+      "source": "Forex",
+      "t": "2026-12-16T06:12+01:00",
+      "heure": "mer. 16 déc. 06:12",
+      "ton": 0,
+      "ton_bucket": null
+    },
     {
       "titre": "L’or recule face à un dollar fort et aux anticipations de hausse de la Fed",
       "lien": "https://fr.investing.com/news/commodities-news/lor-recule-face-a-un-dollar-fort-et-aux-anticipations-de-hausse-de-la-fed-3737699",
@@ -1216,7 +1246,7 @@
     },
     {
       "niveau": "attention",
-      "texte": "DXY en mouvement de +1,22 % sur 5 séances."
+      "texte": "DXY en mouvement de +1,21 % sur 5 séances."
     },
     {
       "niveau": "important",
@@ -1233,9 +1263,9 @@
     "macro": "Yahoo Finance (DXY, VIX, US 10 ans) et FRED (DFII10, T10YIE, DFF, DGS2). Fed et banques : actual Forex Factory s'il est publié, sinon les séries de taux. Géopolitique : dépêches 48 h. Le prix de l'or n'est pas un moteur macro."
   },
   "fetch": {
-    "telechargees": 3,
-    "echecs": 0,
-    "demandees": 6,
+    "telechargees": 0,
+    "echecs": 1,
+    "demandees": 4,
     "minutes": {
       "fichiers": 2
     }
