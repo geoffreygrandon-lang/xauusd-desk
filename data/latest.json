@@ -1,20 +1,20 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-17T23:29:46+01:00",
-  "generated_label": "jeudi 17 décembre 2026, 23:29",
+  "generated_at": "2026-12-18T00:04:56+01:00",
+  "generated_label": "vendredi 18 décembre 2026, 00:04",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
-    "libelle": "Marché ouvert"
+    "libelle": "Marché censé être ouvert, données en retard"
   },
   "price": {
     "last": 3704.605,
     "time": "2026-12-17T22:00+01:00",
     "time_label": "17/12 22:00",
     "en_cours": false,
-    "change_24h": 46.06,
-    "change_24h_pct": 1.259,
+    "change_24h": 44.46,
+    "change_24h_pct": 1.215,
     "change_jour": 51.065,
     "change_jour_pct": 1.398,
     "granularite": "horaire",
@@ -528,7 +528,7 @@
         "id": "dxy",
         "nom": "USD (DXY)",
         "etat": "En hausse",
-        "detail": "106,09 · +0,40 % / 5 j",
+        "detail": "106,06 · +0,37 % / 5 j",
         "impact": "neutre",
         "included": true,
         "score_jour": 1,
@@ -536,8 +536,8 @@
         "source": "Yahoo Finance DX-Y.NYB",
         "as_of": "2026-12-17",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
-        "valeur": 106.094,
-        "variation": 0.40125258675250597
+        "valeur": 106.059,
+        "variation": 0.36812713703553795
       },
       {
         "id": "vix",
@@ -1057,7 +1057,7 @@
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 704,61 $, en hausse de 1,26 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 50 % contre vente 50 %, écart 0 pts, conviction BASSE, delta net -0,42. La séance de New York est haussière. Le sens privilégié pour Asie est l'ACHAT. Le RSI 14 est à 62,3, le prix est au-dessus de la moyenne 20, au-dessus de la moyenne 100. Tendance : Haussière courte. Le biais macro est haussier, conviction faible (USD (DXY) neutre, Sentiment de risque neutre, Taux réels US 10 ans positif, Taux US 10 ans neutre). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 719,12 $ et le plus bas 3 632,07 $. Dépêches Investing (48 h) : « Le dollar canadien en passe de signer sa meilleure journée en deux semaines » ; « Le dollar se stabilise près d’un sommet de 21 mois, les devises asiatiques attendent les banques centrales ».",
+  "brief": "L'or spot XAU/USD cote 3 704,61 $, en hausse de 1,22 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 50 % contre vente 50 %, écart 0 pts, conviction BASSE, delta net -0,42. La séance de New York est haussière. Le sens privilégié pour Asie est l'ACHAT. Le RSI 14 est à 62,3, le prix est au-dessus de la moyenne 20, au-dessus de la moyenne 100. Tendance : Haussière courte. Le biais macro est haussier, conviction faible (USD (DXY) neutre, Sentiment de risque neutre, Taux réels US 10 ans positif, Taux US 10 ans neutre). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 719,12 $ et le plus bas 3 632,07 $. Dépêches Investing (48 h) : « Le dollar canadien en passe de signer sa meilleure journée en deux semaines » ; « Le dollar se stabilise près d’un sommet de 21 mois, les devises asiatiques attendent les banques centrales ».",
   "news": [
     {
       "titre": "Le dollar canadien en passe de signer sa meilleure journée en deux semaines",
@@ -1134,6 +1134,10 @@
   ],
   "alertes": [
     {
+      "niveau": "attention",
+      "texte": "Marché censé être ouvert, données en retard."
+    },
+    {
       "niveau": "important",
       "texte": "Orderflow NEUTRE : zone neutre, éviter de trader."
     }
@@ -1146,7 +1150,7 @@
   "fetch": {
     "telechargees": 0,
     "echecs": 0,
-    "demandees": 1,
+    "demandees": 2,
     "minutes": {
       "fichiers": 3
     }
