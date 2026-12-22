@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-22T13:34:41+01:00",
-  "generated_label": "mardi 22 décembre 2026, 13:34",
+  "generated_at": "2026-12-22T13:56:25+01:00",
+  "generated_label": "mardi 22 décembre 2026, 13:56",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
@@ -26,14 +26,14 @@
     "conviction": "FAIBLE"
   },
   "confidence": {
-    "score": 34,
+    "score": 30,
     "label": "FAIBLE",
     "conviction": "FAIBLE",
     "direction": "BAISSIER",
     "parts": [
       {
         "label": "Force macro (moteurs avec donnée, jour et mois)",
-        "points": 12,
+        "points": 4,
         "actif": true
       },
       {
@@ -43,13 +43,13 @@
       },
       {
         "label": "Confiance = 0,5 × macro + 0,5 × moyenne technique",
-        "points": 34,
+        "points": 30,
         "actif": true
       }
     ]
   },
   "jauge": {
-    "score": 34,
+    "score": 30,
     "label": "FAIBLE",
     "conviction": "FAIBLE",
     "direction": "BAISSIER"
@@ -126,7 +126,7 @@
         "nom": "New York",
         "fenetre": "13:55 – 21:00",
         "jour": "2026-12-22",
-        "statut": "a_venir",
+        "statut": "en_cours",
         "debut": "2026-12-22T13:55:00+01:00",
         "fin": "2026-12-22T21:00:00+01:00",
         "biais": null,
@@ -540,16 +540,16 @@
     "biais": "BAISSIER"
   },
   "macro": {
-    "biais": "BAISSIER",
+    "biais": "HAUSSIER",
     "conviction": "FAIBLE",
-    "force": 12,
+    "force": 4,
     "derniere_mise_a_jour_manuelle": null,
     "drivers": [
       {
         "id": "dxy",
         "nom": "USD (DXY)",
         "etat": "En hausse",
-        "detail": "106,15 · +0,40 % / 5 j",
+        "detail": "106,18 · +0,43 % / 5 j",
         "impact": "negatif",
         "included": true,
         "score_jour": 0,
@@ -557,14 +557,14 @@
         "source": "Yahoo Finance DX-Y.NYB",
         "as_of": "2026-12-22",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
-        "valeur": 106.146,
-        "variation": 0.4029535542210931
+        "valeur": 106.176,
+        "variation": 0.431329243731585
       },
       {
         "id": "vix",
         "nom": "Sentiment de risque",
         "etat": "Stable",
-        "detail": "17,72 · -30,24 % / 5 j",
+        "detail": "17,69 · -30,35 % / 5 j",
         "impact": "neutre",
         "included": true,
         "score_jour": 0,
@@ -572,8 +572,8 @@
         "source": "Yahoo Finance ^VIX",
         "as_of": "2026-12-22",
         "regle": "Jour et mois : VIX ≥ 20 et en hausse → +1 (risk off, positif pour l'or). VIX ≤ 16 et en baisse → −1. Sinon 0. L'impact est le signe de la somme.",
-        "valeur": 17.72,
-        "variation": -30.236222128022895
+        "valeur": 17.69,
+        "variation": -30.354327560099314
       },
       {
         "id": "reels",
@@ -653,17 +653,20 @@
       {
         "id": "geo",
         "nom": "Géopolitique",
-        "etat": "En attente : dépêches géopolitiques",
+        "etat": "En attente : dépêches géopolitiques · dépêche : Les prix du gaz naturel européen rebondissent avec les tensions au Moyen-Orient",
         "detail": "Le prix de l'or n'est pas un moteur macro. Le VIX est noté à part. Une dépêche de tension sur 48 h peut inclure ce moteur.",
-        "impact": "neutre",
-        "included": false,
-        "score_jour": null,
+        "impact": "positif",
+        "included": true,
+        "score_jour": 1,
         "score_mois": null,
         "source": "Investing.com, dépêches 48 h",
         "as_of": null,
         "regle": "Inclus seulement s'il y a une dépêche de tension, sanction, guerre, élection ou tarif sur 48 h (+1). Sinon exclu, impact neutre. Le cours de l'or ne compte pas.",
         "valeur": null,
-        "variation": null
+        "variation": null,
+        "news": [
+          "Les prix du gaz naturel européen rebondissent avec les tensions au Moyen-Orient"
+        ]
       }
     ],
     "calendrier": "Forex Factory"
@@ -673,8 +676,8 @@
       {
         "id": "macro",
         "nom": "Macro",
-        "direction": "BAISSIER",
-        "force": 12
+        "direction": "HAUSSIER",
+        "force": 4
       },
       {
         "id": "biais",
@@ -704,13 +707,13 @@
       }
     ],
     "label": "ALIGNEMENT PARTIEL",
-    "confiance": 34,
+    "confiance": 30,
     "conviction": "FAIBLE",
     "jauge": "FAIBLE",
     "direction": "BAISSIER",
-    "force_macro": 12,
+    "force_macro": 4,
     "moyenne_technique": 55.0,
-    "macro": "BAISSIER",
+    "macro": "HAUSSIER",
     "biais": "BAISSIER",
     "orderflow": "NEUTRE",
     "heatmap": "Distribution",
@@ -1181,8 +1184,17 @@
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 590,34 $, en baisse de 1,30 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 46 % contre vente 54 %, écart 8 pts, conviction BASSE, delta net -9,11. La séance de Asie est baissière. Le sens privilégié pour Londres est la VENTE. Le RSI 14 est à 34,2, le prix est en dessous de la moyenne 20, en dessous de la moyenne 100. Tendance : Baissière. Le biais macro est baissier, conviction faible (USD (DXY) négatif, Sentiment de risque neutre, Taux réels US 10 ans neutre, Taux US 10 ans neutre). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 649,86 $ et le plus bas 3 582,46 $. Dépêches Investing (48 h) : « Les prix de l’or reculent alors que le dollar se stabilise avant les données sur l’inflation américaine » ; « Le dollar canadien démarre la semaine en hausse face au billet vert ».",
+  "brief": "L'or spot XAU/USD cote 3 590,34 $, en baisse de 1,30 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 46 % contre vente 54 %, écart 8 pts, conviction BASSE, delta net -9,11. La séance de Asie est baissière. Le sens privilégié pour Londres est la VENTE. Le RSI 14 est à 34,2, le prix est en dessous de la moyenne 20, en dessous de la moyenne 100. Tendance : Baissière. Le biais macro est haussier, conviction faible (USD (DXY) négatif, Sentiment de risque neutre, Taux réels US 10 ans neutre, Taux US 10 ans neutre). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 649,86 $ et le plus bas 3 582,46 $. Dépêches Investing (48 h) : « Les prix du gaz naturel européen rebondissent avec les tensions au Moyen-Orient » ; « Les prix de l’or reculent alors que le dollar se stabilise avant les données sur l’inflation américaine ».",
   "news": [
+    {
+      "titre": "Les prix du gaz naturel européen rebondissent avec les tensions au Moyen-Orient",
+      "lien": "https://fr.investing.com/news/commodities-news/les-prix-du-gaz-naturel-europeen-rebondissent-avec-les-tensions-au-moyenorient-3744076",
+      "source": "Matières premières",
+      "t": "2026-12-22T13:09+01:00",
+      "heure": "mar. 22 déc. 13:09",
+      "ton": 1,
+      "ton_bucket": "geo"
+    },
     {
       "titre": "Les prix de l’or reculent alors que le dollar se stabilise avant les données sur l’inflation américaine",
       "lien": "https://fr.investing.com/news/commodities-news/lor-sous-pression-alors-que-la-hausse-du-petrole-ravive-les-craintes-dinflation-3743589",
@@ -1241,9 +1253,9 @@
     "macro": "Yahoo Finance (DXY, VIX, US 10 ans) et FRED (DFII10, T10YIE, DFF, DGS2). Fed et banques : actual Forex Factory s'il est publié, sinon les séries de taux. Géopolitique : dépêches 48 h. Le prix de l'or n'est pas un moteur macro."
   },
   "fetch": {
-    "telechargees": 5,
+    "telechargees": 0,
     "echecs": 0,
-    "demandees": 6,
+    "demandees": 1,
     "minutes": {
       "fichiers": 1
     }
