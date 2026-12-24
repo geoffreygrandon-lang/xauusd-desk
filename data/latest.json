@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-24T20:28:55+01:00",
-  "generated_label": "jeudi 24 décembre 2026, 20:28",
+  "generated_at": "2026-12-24T21:12:11+01:00",
+  "generated_label": "jeudi 24 décembre 2026, 21:12",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
@@ -13,8 +13,8 @@
     "time": "2026-12-24T20:00+01:00",
     "time_label": "24/12 20:00",
     "en_cours": false,
-    "change_24h": 24.621,
-    "change_24h_pct": 0.682,
+    "change_24h": 15.911,
+    "change_24h_pct": 0.44,
     "change_jour": 10.126,
     "change_jour_pct": 0.279,
     "granularite": "horaire",
@@ -147,16 +147,37 @@
         "nom": "New York",
         "fenetre": "13:55 – 21:00",
         "jour": "2026-12-24",
-        "statut": "en_cours",
+        "statut": "terminee",
         "debut": "2026-12-24T13:55:00+01:00",
         "fin": "2026-12-24T21:00:00+01:00",
-        "biais": null,
-        "biais_provisoire": "baissière",
-        "score": null,
+        "biais": "baissière",
+        "biais_provisoire": null,
+        "score": -2,
         "variation_pct": -0.0758,
         "range": 21.795000000000073,
         "structure": "plus bas",
-        "composantes": [],
+        "composantes": [
+          {
+            "nom": "Variation",
+            "points": 0,
+            "detail": "-0,08 % (seuil ±0,15 %)"
+          },
+          {
+            "nom": "Clôture vs ouverture",
+            "points": -1,
+            "detail": "3 635,72 $ contre 3 638,47 $"
+          },
+          {
+            "nom": "Position dans le range",
+            "points": 0,
+            "detail": "39 % du range (seuils 33 % / 67 %)"
+          },
+          {
+            "nom": "Structure",
+            "points": -1,
+            "detail": "plus bas"
+          }
+        ],
         "bougies": 6,
         "open": 3638.475,
         "high": 3648.98,
@@ -166,10 +187,10 @@
     ]
   },
   "prefere": {
-    "phrase": "SENS PRIVILÉGIÉ POUR NEW YORK : VENTE",
-    "session": "New York",
+    "phrase": "SENS PRIVILÉGIÉ POUR ASIE : VENTE",
+    "session": "Asie",
     "direction": "VENTE",
-    "base_session": "Londres",
+    "base_session": "New York",
     "base_biais": "baissière",
     "warnings": [
       "Zone neutre : éviter de trader"
@@ -615,7 +636,7 @@
         "id": "nominaux",
         "nom": "Taux US 10 ans",
         "etat": "Stable",
-        "detail": "5,03 % · +0 pb",
+        "detail": "5,03 % · 0 pb",
         "impact": "negatif",
         "included": true,
         "score_jour": 0,
@@ -623,8 +644,8 @@
         "source": "Yahoo Finance ^TNX",
         "as_of": "2026-12-24",
         "regle": "Jour : ±5 pb (hausse du taux nominal = −1 pour l'or). Mois : ±10 pb. Un niveau sans variation n'entre pas dans la moyenne.",
-        "valeur": 5.03,
-        "variation": 0.0019998550415039062
+        "valeur": 5.028,
+        "variation": 0.0
       },
       {
         "id": "fed",
@@ -1196,7 +1217,7 @@
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 635,72 $, en hausse de 0,68 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 54 % contre vente 46 %, écart 8 pts, conviction BASSE, delta net +8,00. La séance de Londres est baissière. Le sens privilégié pour New York est la VENTE. Le RSI 14 est à 53,7, le prix est en dessous de la moyenne 20, au-dessus de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction faible (USD (DXY) neutre, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 662,36 $ et le plus bas 3 590,38 $. Dépêches Investing (48 h) : « Le huard stable alors que les craintes de croissance et le dollar américain freinent les gains la veille de Noël » ; « Le blé Euronext progresse légèrement après l’extension de l’exemption des droits d’exportation par la Russie ».",
+  "brief": "L'or spot XAU/USD cote 3 635,72 $, en hausse de 0,44 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 54 % contre vente 46 %, écart 8 pts, conviction BASSE, delta net +8,00. La séance de New York est baissière. Le sens privilégié pour Asie est la VENTE. Le RSI 14 est à 53,7, le prix est en dessous de la moyenne 20, au-dessus de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction faible (USD (DXY) neutre, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 662,36 $ et le plus bas 3 590,38 $. Dépêches Investing (48 h) : « Le huard stable alors que les craintes de croissance et le dollar américain freinent les gains la veille de Noël » ; « Le blé Euronext progresse légèrement après l’extension de l’exemption des droits d’exportation par la Russie ».",
   "news": [
     {
       "titre": "Le huard stable alors que les craintes de croissance et le dollar américain freinent les gains la veille de Noël",
