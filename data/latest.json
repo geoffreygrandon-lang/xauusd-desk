@@ -1,20 +1,20 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-24T21:51:05+01:00",
-  "generated_label": "jeudi 24 décembre 2026, 21:51",
+  "generated_at": "2026-12-25T00:15:17+01:00",
+  "generated_label": "vendredi 25 décembre 2026, 00:15",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
-    "libelle": "Marché ouvert"
+    "libelle": "Marché censé être ouvert, données en retard"
   },
   "price": {
     "last": 3635.716,
     "time": "2026-12-24T20:00+01:00",
     "time_label": "24/12 20:00",
     "en_cours": false,
-    "change_24h": 15.911,
-    "change_24h_pct": 0.44,
+    "change_24h": 18.881,
+    "change_24h_pct": 0.522,
     "change_jour": 10.126,
     "change_jour_pct": 0.279,
     "granularite": "horaire",
@@ -26,7 +26,7 @@
     "conviction": "FAIBLE"
   },
   "confidence": {
-    "score": 15,
+    "score": 9,
     "label": "FAIBLE",
     "conviction": "FAIBLE",
     "direction": "BAISSIER",
@@ -38,151 +38,88 @@
       },
       {
         "label": "Moyenne technique (biais, momentum, tendance, heatmap)",
-        "points": 16.5,
+        "points": 4.0,
         "actif": true
       },
       {
         "label": "Confiance = 0,5 × macro + 0,5 × moyenne technique",
-        "points": 15,
+        "points": 9,
         "actif": true
       }
     ]
   },
   "jauge": {
-    "score": 15,
+    "score": 9,
     "label": "FAIBLE",
     "conviction": "FAIBLE",
     "direction": "BAISSIER"
   },
   "sessions": {
-    "jour": "2026-12-24",
-    "jour_label": "jeudi 24 décembre",
+    "jour": "2026-12-25",
+    "jour_label": "vendredi 25 décembre",
     "seances": [
       {
         "id": "asia",
         "nom": "Asie",
         "fenetre": "23:00 – 06:55",
-        "jour": "2026-12-24",
-        "statut": "terminee",
-        "debut": "2026-12-23T23:00:00+01:00",
-        "fin": "2026-12-24T06:55:00+01:00",
-        "biais": "haussière",
+        "jour": "2026-12-25",
+        "statut": "en_cours",
+        "debut": "2026-12-24T23:00:00+01:00",
+        "fin": "2026-12-25T06:55:00+01:00",
+        "biais": null,
         "biais_provisoire": null,
-        "score": 4,
-        "variation_pct": 0.6358,
-        "range": 43.75999999999976,
-        "structure": "plus hauts",
-        "composantes": [
-          {
-            "nom": "Variation",
-            "points": 1,
-            "detail": "+0,64 % (seuil ±0,15 %)"
-          },
-          {
-            "nom": "Clôture vs ouverture",
-            "points": 1,
-            "detail": "3 648,64 $ contre 3 625,59 $"
-          },
-          {
-            "nom": "Position dans le range",
-            "points": 1,
-            "detail": "96 % du range (seuils 33 % / 67 %)"
-          },
-          {
-            "nom": "Structure",
-            "points": 1,
-            "detail": "plus hauts"
-          }
-        ],
-        "bougies": 7,
-        "open": 3625.585,
-        "high": 3650.225,
-        "low": 3606.465,
-        "close": 3648.635
+        "score": null,
+        "variation_pct": null,
+        "range": null,
+        "structure": null,
+        "composantes": [],
+        "bougies": 0,
+        "open": null,
+        "high": null,
+        "low": null,
+        "close": null
       },
       {
         "id": "london",
         "nom": "Londres",
         "fenetre": "07:55 – 16:55",
-        "jour": "2026-12-24",
-        "statut": "terminee",
-        "debut": "2026-12-24T07:55:00+01:00",
-        "fin": "2026-12-24T16:55:00+01:00",
-        "biais": "baissière",
+        "jour": "2026-12-25",
+        "statut": "a_venir",
+        "debut": "2026-12-25T07:55:00+01:00",
+        "fin": "2026-12-25T16:55:00+01:00",
+        "biais": null,
         "biais_provisoire": null,
-        "score": -2,
-        "variation_pct": -0.5195,
-        "range": 31.480000000000018,
-        "structure": "plus hauts",
-        "composantes": [
-          {
-            "nom": "Variation",
-            "points": -1,
-            "detail": "-0,52 % (seuil ±0,15 %)"
-          },
-          {
-            "nom": "Clôture vs ouverture",
-            "points": -1,
-            "detail": "3 634,38 $ contre 3 653,36 $"
-          },
-          {
-            "nom": "Position dans le range",
-            "points": -1,
-            "detail": "11 % du range (seuils 33 % / 67 %)"
-          },
-          {
-            "nom": "Structure",
-            "points": 1,
-            "detail": "plus hauts"
-          }
-        ],
-        "bougies": 9,
-        "open": 3653.355,
-        "high": 3662.355,
-        "low": 3630.875,
-        "close": 3634.375
+        "score": null,
+        "variation_pct": null,
+        "range": null,
+        "structure": null,
+        "composantes": [],
+        "bougies": 0,
+        "open": null,
+        "high": null,
+        "low": null,
+        "close": null
       },
       {
         "id": "ny",
         "nom": "New York",
         "fenetre": "13:55 – 21:00",
-        "jour": "2026-12-24",
-        "statut": "terminee",
-        "debut": "2026-12-24T13:55:00+01:00",
-        "fin": "2026-12-24T21:00:00+01:00",
-        "biais": "baissière",
+        "jour": "2026-12-25",
+        "statut": "a_venir",
+        "debut": "2026-12-25T13:55:00+01:00",
+        "fin": "2026-12-25T21:00:00+01:00",
+        "biais": null,
         "biais_provisoire": null,
-        "score": -2,
-        "variation_pct": -0.0758,
-        "range": 21.795000000000073,
-        "structure": "plus bas",
-        "composantes": [
-          {
-            "nom": "Variation",
-            "points": 0,
-            "detail": "-0,08 % (seuil ±0,15 %)"
-          },
-          {
-            "nom": "Clôture vs ouverture",
-            "points": -1,
-            "detail": "3 635,72 $ contre 3 638,47 $"
-          },
-          {
-            "nom": "Position dans le range",
-            "points": 0,
-            "detail": "39 % du range (seuils 33 % / 67 %)"
-          },
-          {
-            "nom": "Structure",
-            "points": -1,
-            "detail": "plus bas"
-          }
-        ],
-        "bougies": 6,
-        "open": 3638.475,
-        "high": 3648.98,
-        "low": 3627.185,
-        "close": 3635.716
+        "score": null,
+        "variation_pct": null,
+        "range": null,
+        "structure": null,
+        "composantes": [],
+        "bougies": 0,
+        "open": null,
+        "high": null,
+        "low": null,
+        "close": null
       }
     ]
   },
@@ -569,8 +506,8 @@
         "c": 3635.716
       }
     ],
-    "heatmap": "Accumulation",
-    "heatmap_x_pct": 22.1
+    "heatmap": "Neutre",
+    "heatmap_x_pct": 53.2
   },
   "technicals": {
     "sma20": 3638.718,
@@ -672,7 +609,7 @@
         "score_jour": 0,
         "score_mois": 0,
         "source": "FRED T10YIE",
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "regle": "Jour : hausse du point mort > 5 pb → +1, sinon 0 (un repli reste neutre). Mois : seuil 10 pb. L'impact est le signe de la somme.",
         "valeur": 2.17,
         "variation": 0.04999999999999982
@@ -742,23 +679,23 @@
       {
         "id": "heatmap",
         "nom": "Heatmap",
-        "direction": "HAUSSIER",
-        "force": 56,
-        "etat": "Accumulation",
-        "x_pct": 22.1
+        "direction": "NEUTRE",
+        "force": 6,
+        "etat": "Neutre",
+        "x_pct": 53.2
       }
     ],
     "label": "AUCUN",
-    "confiance": 15,
+    "confiance": 9,
     "conviction": "FAIBLE",
     "jauge": "FAIBLE",
     "direction": "BAISSIER",
     "force_macro": 14,
-    "moyenne_technique": 16.5,
+    "moyenne_technique": 4.0,
     "macro": "BAISSIER",
     "biais": "BAISSIER",
     "orderflow": "NEUTRE",
-    "heatmap": "Accumulation",
+    "heatmap": "Neutre",
     "tendance": "NEUTRE"
   },
   "levels": [
@@ -803,48 +740,6 @@
       "distance": -78.31,
       "distance_pct": -2.15,
       "type": "marche"
-    },
-    {
-      "nom": "Asie plus haut",
-      "prix": 3650.22,
-      "distance": 14.51,
-      "distance_pct": 0.4,
-      "type": "seance"
-    },
-    {
-      "nom": "Asie plus bas",
-      "prix": 3606.47,
-      "distance": -29.25,
-      "distance_pct": -0.8,
-      "type": "seance"
-    },
-    {
-      "nom": "Londres plus haut",
-      "prix": 3662.36,
-      "distance": 26.64,
-      "distance_pct": 0.73,
-      "type": "seance"
-    },
-    {
-      "nom": "Londres plus bas",
-      "prix": 3630.88,
-      "distance": -4.84,
-      "distance_pct": -0.13,
-      "type": "seance"
-    },
-    {
-      "nom": "New York plus haut",
-      "prix": 3648.98,
-      "distance": 13.26,
-      "distance_pct": 0.36,
-      "type": "seance"
-    },
-    {
-      "nom": "New York plus bas",
-      "prix": 3627.18,
-      "distance": -8.53,
-      "distance_pct": -0.23,
-      "type": "seance"
     },
     {
       "nom": "Nombre rond centaine",
@@ -912,42 +807,32 @@
   ],
   "niveaux": {
     "vwap_jour": 3637.19,
-    "vwap_ny": 3636.66,
+    "vwap_ny": null,
     "ouverture": 3625.59,
     "offre": [
       {
-        "prix": 3636.92,
+        "prix": 3637.19,
         "labels": [
-          "VWAP NY",
           "VWAP jour"
         ],
-        "label": "VWAP NY, VWAP jour",
-        "distance_pct": 0.03
+        "label": "VWAP jour",
+        "distance_pct": 0.04
       },
       {
-        "prix": 3648.98,
+        "prix": 3650.0,
         "labels": [
-          "Haut NY"
+          "Rond 3650"
         ],
-        "label": "Haut NY",
-        "distance_pct": 0.36
-      },
-      {
-        "prix": 3650.11,
-        "labels": [
-          "Rond 3650",
-          "Haut Asie"
-        ],
-        "label": "Rond 3650, Haut Asie",
-        "distance_pct": 0.4
+        "label": "Rond 3650",
+        "distance_pct": 0.39
       },
       {
         "prix": 3662.36,
         "labels": [
-          "Haut Londres",
-          "Haut jour"
+          "Haut jour",
+          "Haut veille"
         ],
-        "label": "Haut Londres, Haut jour",
+        "label": "Haut jour, Haut veille",
         "distance_pct": 0.73
       },
       {
@@ -977,28 +862,12 @@
     ],
     "demande": [
       {
-        "prix": 3630.88,
+        "prix": 3632.5,
         "labels": [
-          "Bas Londres"
+          "POC"
         ],
-        "label": "Bas Londres",
-        "distance_pct": -0.13
-      },
-      {
-        "prix": 3627.18,
-        "labels": [
-          "Bas NY"
-        ],
-        "label": "Bas NY",
-        "distance_pct": -0.23
-      },
-      {
-        "prix": 3626.15,
-        "labels": [
-          "Haut veille"
-        ],
-        "label": "Haut veille",
-        "distance_pct": -0.26
+        "label": "POC",
+        "distance_pct": -0.09
       },
       {
         "prix": 3625.0,
@@ -1011,19 +880,11 @@
       {
         "prix": 3606.47,
         "labels": [
-          "Bas Asie",
-          "Bas jour"
+          "Bas jour",
+          "Bas veille"
         ],
-        "label": "Bas Asie, Bas jour",
+        "label": "Bas jour, Bas veille",
         "distance_pct": -0.8
-      },
-      {
-        "prix": 3602.5,
-        "labels": [
-          "POC"
-        ],
-        "label": "POC",
-        "distance_pct": -0.91
       },
       {
         "prix": 3600.0,
@@ -1042,124 +903,67 @@
         "distance_pct": -1.67
       },
       {
-        "prix": 3567.77,
+        "prix": 3567.7,
         "labels": [
-          "Bas semaine",
-          "Bas veille"
+          "Bas semaine"
         ],
-        "label": "Bas semaine, Bas veille",
+        "label": "Bas semaine",
         "distance_pct": -1.87
       }
     ],
     "prix": 3635.72
   },
   "profil": {
-    "poc_bas": 3600,
-    "poc_haut": 3605,
-    "poc": 3602.5,
-    "va_bas": 3580,
-    "va_haut": 3650,
-    "x_pct": 22.1,
-    "etat": "Accumulation",
-    "direction": "HAUSSIER",
-    "force": 56,
+    "poc_bas": 3630,
+    "poc_haut": 3635,
+    "poc": 3632.5,
+    "va_bas": 3625,
+    "va_haut": 3655,
+    "x_pct": 53.2,
+    "etat": "Neutre",
+    "direction": "NEUTRE",
+    "force": 6,
     "bins": [
-      {
-        "bas": 3565,
-        "haut": 3570,
-        "volume": 0.0615,
-        "poc": false,
-        "va": false
-      },
-      {
-        "bas": 3570,
-        "haut": 3575,
-        "volume": 0.4814,
-        "poc": false,
-        "va": false
-      },
-      {
-        "bas": 3575,
-        "haut": 3580,
-        "volume": 3.4299,
-        "poc": false,
-        "va": false
-      },
-      {
-        "bas": 3580,
-        "haut": 3585,
-        "volume": 4.4837,
-        "poc": false,
-        "va": true
-      },
-      {
-        "bas": 3585,
-        "haut": 3590,
-        "volume": 4.832,
-        "poc": false,
-        "va": true
-      },
-      {
-        "bas": 3590,
-        "haut": 3595,
-        "volume": 5.3877,
-        "poc": false,
-        "va": true
-      },
-      {
-        "bas": 3595,
-        "haut": 3600,
-        "volume": 7.1608,
-        "poc": false,
-        "va": true
-      },
-      {
-        "bas": 3600,
-        "haut": 3605,
-        "volume": 13.218,
-        "poc": true,
-        "va": true
-      },
       {
         "bas": 3605,
         "haut": 3610,
-        "volume": 12.0437,
+        "volume": 0.6986,
         "poc": false,
-        "va": true
+        "va": false
       },
       {
         "bas": 3610,
         "haut": 3615,
-        "volume": 3.4257,
+        "volume": 1.4315,
         "poc": false,
         "va": false
       },
       {
         "bas": 3615,
         "haut": 3620,
-        "volume": 3.0625,
+        "volume": 2.1034,
         "poc": false,
         "va": false
       },
       {
         "bas": 3620,
         "haut": 3625,
-        "volume": 3.9153,
+        "volume": 2.5819,
         "poc": false,
         "va": false
       },
       {
         "bas": 3625,
         "haut": 3630,
-        "volume": 3.8982,
+        "volume": 3.8541,
         "poc": false,
-        "va": false
+        "va": true
       },
       {
         "bas": 3630,
         "haut": 3635,
         "volume": 6.716,
-        "poc": false,
+        "poc": true,
         "va": true
       },
       {
@@ -1188,7 +992,7 @@
         "haut": 3655,
         "volume": 3.3552,
         "poc": false,
-        "va": false
+        "va": true
       },
       {
         "bas": 3655,
@@ -1206,7 +1010,7 @@
       }
     ]
   },
-  "gameplan": "Autour du prix, la demande la plus proche est à 3 630,88 $ (-0,13 %, Bas Londres) et l'offre la plus proche est à 3 636,92 $ (+0,03 %, VWAP NY, VWAP jour). Zone de valeur 3 580,00 $ – 3 650,00 $, POC 3 600,00 $ – 3 605,00 $.\n\nSens privilégié VENTE. Zone d'entrée : le premier paquet d'offre, VWAP NY, VWAP jour vers 3 636,92 $. Confirmation : rejet du niveau, puis clôture horaire qui repasse sous la zone, avec un signal orderflow VENDEUR (actuellement NEUTRE). Objectifs : 3 630,88 $, 3 627,18 $, 3 626,15 $. Rester à plat si la clôture horaire revient dans la zone de valeur. Invalidation : clôture horaire au-dessus de 3 648,98 $.",
+  "gameplan": "Autour du prix, la demande la plus proche est à 3 632,50 $ (-0,09 %, POC) et l'offre la plus proche est à 3 637,19 $ (+0,04 %, VWAP jour). Zone de valeur 3 625,00 $ – 3 655,00 $, POC 3 630,00 $ – 3 635,00 $.\n\nSens privilégié VENTE. Zone d'entrée : le premier paquet d'offre, VWAP jour vers 3 637,19 $. Confirmation : rejet du niveau, puis clôture horaire qui repasse sous la zone, avec un signal orderflow VENDEUR (actuellement NEUTRE). Objectifs : 3 632,50 $, 3 625,00 $, 3 606,47 $. Rester à plat si la clôture horaire revient dans la zone de valeur. Invalidation : clôture horaire au-dessus de 3 650,00 $.",
   "risque": {
     "ouverture": 3625.59,
     "dernier": 3635.72,
@@ -1217,7 +1021,7 @@
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 635,72 $, en hausse de 0,44 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 54 % contre vente 46 %, écart 8 pts, conviction BASSE, delta net +8,00. La séance de New York est baissière. Le sens privilégié pour Asie est la VENTE. Le RSI 14 est à 53,7, le prix est en dessous de la moyenne 20, au-dessus de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction faible (USD (DXY) neutre, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 662,36 $ et le plus bas 3 590,38 $. Dépêches Investing (48 h) : « Le huard stable alors que les craintes de croissance et le dollar américain freinent les gains la veille de Noël » ; « Le blé Euronext progresse légèrement après l’extension de l’exemption des droits d’exportation par la Russie ».",
+  "brief": "L'or spot XAU/USD cote 3 635,72 $, en hausse de 0,52 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 54 % contre vente 46 %, écart 8 pts, conviction BASSE, delta net +8,00. La séance de New York est baissière. Le sens privilégié pour Asie est la VENTE. Le RSI 14 est à 53,7, le prix est en dessous de la moyenne 20, au-dessus de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction faible (USD (DXY) neutre, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 662,36 $ et le plus bas 3 590,38 $. Dépêches Investing (48 h) : « Le huard stable alors que les craintes de croissance et le dollar américain freinent les gains la veille de Noël » ; « Le blé Euronext progresse légèrement après l’extension de l’exemption des droits d’exportation par la Russie ».",
   "news": [
     {
       "titre": "Le huard stable alors que les craintes de croissance et le dollar américain freinent les gains la veille de Noël",
@@ -1238,7 +1042,7 @@
       "ton_bucket": "geo"
     },
     {
-      "titre": "Le yuan en tête des gains après la trêve commerciale ; le dollar résiste",
+      "titre": "Le dollar recule alors que la trêve commerciale sino-américaine soutient le yuan",
       "lien": "https://fr.investing.com/news/forex-news/devises-asiatiques-en-hausse-face-au-recul-du-dollar-apres-les-donnees-dinflation-us--won-et-yuan-en-tete-3745840",
       "source": "Forex",
       "t": "2026-12-24T05:56+01:00",
@@ -1294,6 +1098,10 @@
   ],
   "alertes": [
     {
+      "niveau": "attention",
+      "texte": "Marché censé être ouvert, données en retard."
+    },
+    {
       "niveau": "important",
       "texte": "Orderflow NEUTRE : zone neutre, éviter de trader."
     }
@@ -1305,10 +1113,10 @@
   },
   "fetch": {
     "telechargees": 0,
-    "echecs": 1,
-    "demandees": 6,
+    "echecs": 0,
+    "demandees": 3,
     "minutes": {
-      "fichiers": 1
+      "fichiers": 3
     }
   },
   "notifications": {
