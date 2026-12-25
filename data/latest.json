@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-25T15:16:40+01:00",
-  "generated_label": "vendredi 25 décembre 2026, 15:16",
+  "generated_at": "2026-12-25T18:55:02+01:00",
+  "generated_label": "vendredi 25 décembre 2026, 18:55",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
@@ -13,8 +13,8 @@
     "time": "2026-12-24T19:43+01:00",
     "time_label": "24/12 19:43",
     "en_cours": false,
-    "change_24h": -4.809,
-    "change_24h_pct": -0.132,
+    "change_24h": 5.931,
+    "change_24h_pct": 0.163,
     "change_jour": 10.126,
     "change_jour_pct": 0.279,
     "granularite": "minute",
@@ -84,7 +84,7 @@
         "nom": "Londres",
         "fenetre": "07:55 – 16:55",
         "jour": "2026-12-25",
-        "statut": "en_cours",
+        "statut": "terminee",
         "debut": "2026-12-25T07:55:00+01:00",
         "fin": "2026-12-25T16:55:00+01:00",
         "biais": null,
@@ -93,7 +93,7 @@
         "variation_pct": null,
         "range": null,
         "structure": null,
-        "composantes": [],
+        "composantes": null,
         "bougies": 0,
         "open": null,
         "high": null,
@@ -124,10 +124,10 @@
     ]
   },
   "prefere": {
-    "phrase": "SENS PRIVILÉGIÉ POUR LONDRES : INDISPONIBLE",
-    "session": "Londres",
+    "phrase": "SENS PRIVILÉGIÉ POUR NEW YORK : INDISPONIBLE",
+    "session": "New York",
     "direction": "ATTENDRE",
-    "base_session": "Asie",
+    "base_session": "Londres",
     "base_biais": null,
     "warnings": [
       "Zone neutre : éviter de trader"
@@ -1022,7 +1022,7 @@
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 635,72 $, en baisse de 0,13 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 54 % contre vente 46 %, écart 8 pts, conviction BASSE, delta net +8,00. Sens privilégié pour londres : indisponible. Le RSI 14 est à 53,7, le prix est en dessous de la moyenne 20, au-dessus de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction faible (USD (DXY) neutre, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 662,36 $ et le plus bas 3 590,38 $. Dépêches Investing (48 h) : « Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces » ; « Le huard stable alors que les craintes de croissance et le dollar américain freinent les gains la veille de Noël ».",
+  "brief": "L'or spot XAU/USD cote 3 635,72 $, en hausse de 0,16 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 54 % contre vente 46 %, écart 8 pts, conviction BASSE, delta net +8,00. Sens privilégié pour new york : indisponible. Le RSI 14 est à 53,7, le prix est en dessous de la moyenne 20, au-dessus de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction faible (USD (DXY) neutre, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 662,36 $ et le plus bas 3 590,38 $. Dépêches Investing (48 h) : « Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces » ; « Le huard stable alors que les craintes de croissance et le dollar américain freinent les gains la veille de Noël ».",
   "news": [
     {
       "titre": "Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces",
@@ -1068,15 +1068,6 @@
       "heure": "jeu. 24 déc. 04:38",
       "ton": 0,
       "ton_bucket": null
-    },
-    {
-      "titre": "Comment Citi envisage l’évolution du dollar américain",
-      "lien": "https://fr.investing.com/news/forex-news/comment-citi-envisage-levolution-du-dollar-americain-3745421",
-      "source": "Forex",
-      "t": "2026-12-23T16:06+01:00",
-      "heure": "mer. 23 déc. 16:06",
-      "ton": 0,
-      "ton_bucket": null
     }
   ],
   "alertes": [
@@ -1096,10 +1087,10 @@
   },
   "fetch": {
     "telechargees": 0,
-    "echecs": 0,
+    "echecs": 1,
     "demandees": 6,
     "minutes": {
-      "fichiers": 1
+      "fichiers": 0
     }
   },
   "notifications": {
