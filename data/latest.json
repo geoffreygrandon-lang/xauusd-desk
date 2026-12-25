@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-25T01:04:55+01:00",
-  "generated_label": "vendredi 25 décembre 2026, 01:04",
+  "generated_at": "2026-12-25T12:45:12+01:00",
+  "generated_label": "vendredi 25 décembre 2026, 12:45",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
@@ -10,14 +10,14 @@
   },
   "price": {
     "last": 3635.716,
-    "time": "2026-12-24T20:00+01:00",
-    "time_label": "24/12 20:00",
+    "time": "2026-12-24T19:43+01:00",
+    "time_label": "24/12 19:43",
     "en_cours": false,
-    "change_24h": 23.281,
-    "change_24h_pct": 0.644,
+    "change_24h": -6.959,
+    "change_24h_pct": -0.191,
     "change_jour": 10.126,
     "change_jour_pct": 0.279,
-    "granularite": "horaire",
+    "granularite": "minute",
     "ouverture_jour": 3625.59
   },
   "banner": {
@@ -38,7 +38,7 @@
       },
       {
         "label": "Moyenne technique (biais, momentum, tendance, heatmap)",
-        "points": 4.0,
+        "points": 3.5,
         "actif": true
       },
       {
@@ -63,7 +63,7 @@
         "nom": "Asie",
         "fenetre": "23:00 – 06:55",
         "jour": "2026-12-25",
-        "statut": "en_cours",
+        "statut": "terminee",
         "debut": "2026-12-24T23:00:00+01:00",
         "fin": "2026-12-25T06:55:00+01:00",
         "biais": null,
@@ -72,7 +72,7 @@
         "variation_pct": null,
         "range": null,
         "structure": null,
-        "composantes": [],
+        "composantes": null,
         "bougies": 0,
         "open": null,
         "high": null,
@@ -84,7 +84,7 @@
         "nom": "Londres",
         "fenetre": "07:55 – 16:55",
         "jour": "2026-12-25",
-        "statut": "a_venir",
+        "statut": "en_cours",
         "debut": "2026-12-25T07:55:00+01:00",
         "fin": "2026-12-25T16:55:00+01:00",
         "biais": null,
@@ -124,11 +124,11 @@
     ]
   },
   "prefere": {
-    "phrase": "SENS PRIVILÉGIÉ POUR ASIE : VENTE",
-    "session": "Asie",
-    "direction": "VENTE",
-    "base_session": "New York",
-    "base_biais": "baissière",
+    "phrase": "SENS PRIVILÉGIÉ POUR LONDRES : INDISPONIBLE",
+    "session": "Londres",
+    "direction": "ATTENDRE",
+    "base_session": "Asie",
+    "base_biais": null,
     "warnings": [
       "Zone neutre : éviter de trader"
     ]
@@ -507,7 +507,7 @@
       }
     ],
     "heatmap": "Neutre",
-    "heatmap_x_pct": 53.2
+    "heatmap_x_pct": 52.6
   },
   "technicals": {
     "sma20": 3638.718,
@@ -537,7 +537,7 @@
         "as_of": "2026-12-24",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
         "valeur": 106.064,
-        "variation": 0.013201262198937481
+        "variation": 0.009424334321857276
       },
       {
         "id": "vix",
@@ -632,7 +632,7 @@
       {
         "id": "geo",
         "nom": "Géopolitique",
-        "etat": "En attente : dépêches géopolitiques · dépêche : Le blé Euronext progresse légèrement après l’extension de l’exemption des droits d’exportation par la Russie",
+        "etat": "En attente : dépêches géopolitiques · dépêche : Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces · Le blé Euronext progresse légèrement après l’extension de l’exemption des droits d’exportation par la Russie",
         "detail": "Le prix de l'or n'est pas un moteur macro. Le VIX est noté à part. Une dépêche de tension sur 48 h peut inclure ce moteur.",
         "impact": "positif",
         "included": true,
@@ -644,6 +644,7 @@
         "valeur": null,
         "variation": null,
         "news": [
+          "Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces",
           "Le blé Euronext progresse légèrement après l’extension de l’exemption des droits d’exportation par la Russie"
         ]
       }
@@ -662,7 +663,7 @@
         "id": "biais",
         "nom": "Biais",
         "direction": "BAISSIER",
-        "force": 2
+        "force": 1
       },
       {
         "id": "momentum",
@@ -680,9 +681,9 @@
         "id": "heatmap",
         "nom": "Heatmap",
         "direction": "NEUTRE",
-        "force": 6,
+        "force": 5,
         "etat": "Neutre",
-        "x_pct": 53.2
+        "x_pct": 52.6
       }
     ],
     "label": "AUCUN",
@@ -691,7 +692,7 @@
     "jauge": "FAIBLE",
     "direction": "BAISSIER",
     "force_macro": 14,
-    "moyenne_technique": 4.0,
+    "moyenne_technique": 3.5,
     "macro": "BAISSIER",
     "biais": "BAISSIER",
     "orderflow": "NEUTRE",
@@ -806,17 +807,17 @@
     }
   ],
   "niveaux": {
-    "vwap_jour": 3637.19,
+    "vwap_jour": 3636.69,
     "vwap_ny": null,
     "ouverture": 3625.59,
     "offre": [
       {
-        "prix": 3637.19,
+        "prix": 3636.69,
         "labels": [
           "VWAP jour"
         ],
         "label": "VWAP jour",
-        "distance_pct": 0.04
+        "distance_pct": 0.03
       },
       {
         "prix": 3650.0,
@@ -917,100 +918,100 @@
     "poc_bas": 3630,
     "poc_haut": 3635,
     "poc": 3632.5,
-    "va_bas": 3625,
+    "va_bas": 3620,
     "va_haut": 3655,
-    "x_pct": 53.2,
+    "x_pct": 52.6,
     "etat": "Neutre",
     "direction": "NEUTRE",
-    "force": 6,
+    "force": 5,
     "bins": [
       {
         "bas": 3605,
         "haut": 3610,
-        "volume": 0.6986,
+        "volume": 0.764,
         "poc": false,
         "va": false
       },
       {
         "bas": 3610,
         "haut": 3615,
-        "volume": 1.4315,
+        "volume": 1.9772,
         "poc": false,
         "va": false
       },
       {
         "bas": 3615,
         "haut": 3620,
-        "volume": 2.1034,
+        "volume": 1.6411,
         "poc": false,
         "va": false
       },
       {
         "bas": 3620,
         "haut": 3625,
-        "volume": 2.5819,
-        "poc": false,
-        "va": false
-      },
-      {
-        "bas": 3625,
-        "haut": 3630,
-        "volume": 3.8541,
+        "volume": 3.2761,
         "poc": false,
         "va": true
       },
       {
+        "bas": 3625,
+        "haut": 3630,
+        "volume": 2.5445,
+        "poc": false,
+        "va": false
+      },
+      {
         "bas": 3630,
         "haut": 3635,
-        "volume": 6.716,
+        "volume": 7.4982,
         "poc": true,
         "va": true
       },
       {
         "bas": 3635,
         "haut": 3640,
-        "volume": 5.5381,
+        "volume": 5.6934,
         "poc": false,
         "va": true
       },
       {
         "bas": 3640,
         "haut": 3645,
-        "volume": 5.199,
+        "volume": 4.3343,
         "poc": false,
         "va": true
       },
       {
         "bas": 3645,
         "haut": 3650,
-        "volume": 4.4086,
+        "volume": 4.5854,
         "poc": false,
         "va": true
       },
       {
         "bas": 3650,
         "haut": 3655,
-        "volume": 3.3552,
+        "volume": 3.7787,
         "poc": false,
         "va": true
       },
       {
         "bas": 3655,
         "haut": 3660,
-        "volume": 2.4884,
+        "volume": 2.5146,
         "poc": false,
         "va": false
       },
       {
         "bas": 3660,
         "haut": 3665,
-        "volume": 0.5271,
+        "volume": 0.2944,
         "poc": false,
         "va": false
       }
     ]
   },
-  "gameplan": "Autour du prix, la demande la plus proche est à 3 632,50 $ (-0,09 %, POC) et l'offre la plus proche est à 3 637,19 $ (+0,04 %, VWAP jour). Zone de valeur 3 625,00 $ – 3 655,00 $, POC 3 630,00 $ – 3 635,00 $.\n\nSens privilégié VENTE. Zone d'entrée : le premier paquet d'offre, VWAP jour vers 3 637,19 $. Confirmation : rejet du niveau, puis clôture horaire qui repasse sous la zone, avec un signal orderflow VENDEUR (actuellement NEUTRE). Objectifs : 3 632,50 $, 3 625,00 $, 3 606,47 $. Rester à plat si la clôture horaire revient dans la zone de valeur. Invalidation : clôture horaire au-dessus de 3 650,00 $.",
+  "gameplan": "Autour du prix, la demande la plus proche est à 3 632,50 $ (-0,09 %, POC) et l'offre la plus proche est à 3 636,69 $ (+0,03 %, VWAP jour). Zone de valeur 3 620,00 $ – 3 655,00 $, POC 3 630,00 $ – 3 635,00 $.\n\nPas de plan directionnel : le sens privilégié est d'attendre, ou la zone d'entrée n'est pas côté prix. On reste à plat tant qu'une clôture horaire ne sort pas de la zone de valeur avec un orderflow qui confirme.",
   "risque": {
     "ouverture": 3625.59,
     "dernier": 3635.72,
@@ -1021,8 +1022,17 @@
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 635,72 $, en hausse de 0,64 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 54 % contre vente 46 %, écart 8 pts, conviction BASSE, delta net +8,00. La séance de New York est baissière. Le sens privilégié pour Asie est la VENTE. Le RSI 14 est à 53,7, le prix est en dessous de la moyenne 20, au-dessus de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction faible (USD (DXY) neutre, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 662,36 $ et le plus bas 3 590,38 $. Dépêches Investing (48 h) : « Le huard stable alors que les craintes de croissance et le dollar américain freinent les gains la veille de Noël » ; « Le blé Euronext progresse légèrement après l’extension de l’exemption des droits d’exportation par la Russie ».",
+  "brief": "L'or spot XAU/USD cote 3 635,72 $, en baisse de 0,19 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 54 % contre vente 46 %, écart 8 pts, conviction BASSE, delta net +8,00. Sens privilégié pour londres : indisponible. Le RSI 14 est à 53,7, le prix est en dessous de la moyenne 20, au-dessus de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction faible (USD (DXY) neutre, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 662,36 $ et le plus bas 3 590,38 $. Dépêches Investing (48 h) : « Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces » ; « Le huard stable alors que les craintes de croissance et le dollar américain freinent les gains la veille de Noël ».",
   "news": [
+    {
+      "titre": "Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces",
+      "lien": "https://fr.investing.com/news/forex-news/le-yuan-chinois-saffaiblit-face-aux-craintes-de-guerre-commerciale-liee-aux-puces-3746206",
+      "source": "Forex",
+      "t": "2026-12-25T09:07+01:00",
+      "heure": "ven. 25 déc. 09:07",
+      "ton": 1,
+      "ton_bucket": "geo"
+    },
     {
       "titre": "Le huard stable alors que les craintes de croissance et le dollar américain freinent les gains la veille de Noël",
       "lien": "https://fr.investing.com/news/forex-news/le-huard-stable-alors-que-les-craintes-de-croissance-et-le-dollar-americain-freinent-les-gains-la-veille-de-noel-3746136",
@@ -1067,33 +1077,6 @@
       "heure": "mer. 23 déc. 16:06",
       "ton": 0,
       "ton_bucket": null
-    },
-    {
-      "titre": "La livre sterling recule face au dollar avant les données d’inflation américaines",
-      "lien": "https://fr.investing.com/news/forex-news/la-livre-sterling-recule-face-au-dollar-avant-les-donnees-dinflation-americaines-3745062",
-      "source": "Forex",
-      "t": "2026-12-23T11:01+01:00",
-      "heure": "mer. 23 déc. 11:01",
-      "ton": 0,
-      "ton_bucket": null
-    },
-    {
-      "titre": "Le dollar américain se raffermit après des données d’inflation supérieures aux attentes",
-      "lien": "https://fr.investing.com/news/forex-news/les-devises-asiatiques-stables-alors-que-le-dollar-reste-proche-dun-sommet-de-21-mois-3744929",
-      "source": "Forex",
-      "t": "2026-12-23T05:33+01:00",
-      "heure": "mer. 23 déc. 05:33",
-      "ton": 0,
-      "ton_bucket": null
-    },
-    {
-      "titre": "L’or volatil après une inflation américaine supérieure aux attentes en novembre",
-      "lien": "https://fr.investing.com/news/commodities-news/lor-sous-pression-alors-que-la-hausse-du-petrole-ravive-les-craintes-dinflation-3744913",
-      "source": "Matières premières",
-      "t": "2026-12-23T03:15+01:00",
-      "heure": "mer. 23 déc. 03:15",
-      "ton": 0,
-      "ton_bucket": null
     }
   ],
   "alertes": [
@@ -1113,10 +1096,10 @@
   },
   "fetch": {
     "telechargees": 0,
-    "echecs": 1,
-    "demandees": 2,
+    "echecs": 0,
+    "demandees": 6,
     "minutes": {
-      "fichiers": 1
+      "fichiers": 2
     }
   },
   "notifications": {
