@@ -1,24 +1,24 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-26T00:34:03+01:00",
-  "generated_label": "samedi 26 décembre 2026, 00:34",
+  "generated_at": "2026-12-28T14:37:51+01:00",
+  "generated_label": "lundi 28 décembre 2026, 14:37",
   "timezone": "Europe/Paris",
   "market": {
-    "ouvert": false,
-    "libelle": "Marché fermé (week-end)"
+    "ouvert": true,
+    "libelle": "Marché ouvert"
   },
   "price": {
-    "last": 3635.716,
-    "time": "2026-12-24T19:43+01:00",
-    "time_label": "24/12 19:43",
+    "last": 3596.77,
+    "time": "2026-12-28T14:00+01:00",
+    "time_label": "28/12 14:00",
     "en_cours": false,
-    "change_24h": 0.0,
-    "change_24h_pct": 0.0,
-    "change_jour": 10.126,
-    "change_jour_pct": 0.279,
-    "granularite": "minute",
-    "ouverture_jour": 3625.59
+    "change_24h": -38.946,
+    "change_24h_pct": -1.071,
+    "change_jour": -42.63,
+    "change_jour_pct": -1.171,
+    "granularite": "horaire",
+    "ouverture_jour": 3639.4
   },
   "banner": {
     "direction": "BAISSIER",
@@ -26,7 +26,7 @@
     "conviction": "FAIBLE"
   },
   "confidence": {
-    "score": 9,
+    "score": 27,
     "label": "FAIBLE",
     "conviction": "FAIBLE",
     "direction": "BAISSIER",
@@ -38,83 +38,104 @@
       },
       {
         "label": "Moyenne technique (biais, momentum, tendance, heatmap)",
-        "points": 3.5,
+        "points": 39.8,
         "actif": true
       },
       {
         "label": "Confiance = 0,5 × macro + 0,5 × moyenne technique",
-        "points": 9,
+        "points": 27,
         "actif": true
       }
     ]
   },
   "jauge": {
-    "score": 9,
+    "score": 27,
     "label": "FAIBLE",
     "conviction": "FAIBLE",
     "direction": "BAISSIER"
   },
   "sessions": {
-    "jour": "2026-12-25",
-    "jour_label": "vendredi 25 décembre",
+    "jour": "2026-12-28",
+    "jour_label": "lundi 28 décembre",
     "seances": [
       {
         "id": "asia",
         "nom": "Asie",
         "fenetre": "23:00 – 06:55",
-        "jour": "2026-12-25",
+        "jour": "2026-12-28",
         "statut": "terminee",
-        "debut": "2026-12-24T23:00:00+01:00",
-        "fin": "2026-12-25T06:55:00+01:00",
-        "biais": null,
+        "debut": "2026-12-27T23:00:00+01:00",
+        "fin": "2026-12-28T06:55:00+01:00",
+        "biais": "baissière",
         "biais_provisoire": null,
-        "score": null,
-        "variation_pct": null,
-        "range": null,
-        "structure": null,
-        "composantes": null,
-        "bougies": 0,
-        "open": null,
-        "high": null,
-        "low": null,
-        "close": null
+        "score": -3,
+        "variation_pct": -0.4695,
+        "range": 21.0,
+        "structure": "sans référence",
+        "composantes": [
+          {
+            "nom": "Variation",
+            "points": -1,
+            "detail": "-0,47 % (seuil ±0,15 %)"
+          },
+          {
+            "nom": "Clôture vs ouverture",
+            "points": -1,
+            "detail": "3 622,31 $ contre 3 639,39 $"
+          },
+          {
+            "nom": "Position dans le range",
+            "points": -1,
+            "detail": "0 % du range (seuils 33 % / 67 %)"
+          },
+          {
+            "nom": "Structure",
+            "points": 0,
+            "detail": "sans référence"
+          }
+        ],
+        "bougies": 60,
+        "open": 3639.395,
+        "high": 3643.225,
+        "low": 3622.225,
+        "close": 3622.308
       },
       {
         "id": "london",
         "nom": "Londres",
         "fenetre": "07:55 – 16:55",
-        "jour": "2026-12-25",
-        "statut": "terminee",
-        "debut": "2026-12-25T07:55:00+01:00",
-        "fin": "2026-12-25T16:55:00+01:00",
+        "jour": "2026-12-28",
+        "statut": "en_cours",
+        "debut": "2026-12-28T07:55:00+01:00",
+        "fin": "2026-12-28T16:55:00+01:00",
         "biais": null,
-        "biais_provisoire": null,
+        "biais_provisoire": "neutre",
         "score": null,
-        "variation_pct": null,
-        "range": null,
-        "structure": null,
-        "composantes": null,
-        "bougies": 0,
-        "open": null,
-        "high": null,
-        "low": null,
-        "close": null
+        "variation_pct": 0.0396,
+        "range": 15.605000000000018,
+        "structure": "plus bas",
+        "composantes": [],
+        "bougies": 4,
+        "open": 3595.345,
+        "high": 3605.435,
+        "low": 3589.83,
+        "close": 3596.77
       },
       {
         "id": "ny",
         "nom": "New York",
         "fenetre": "13:55 – 21:00",
-        "jour": "2026-12-25",
-        "statut": "terminee",
-        "debut": "2026-12-25T13:55:00+01:00",
-        "fin": "2026-12-25T21:00:00+01:00",
+        "jour": "2026-12-28",
+        "statut": "en_cours",
+        "debut": "2026-12-28T13:55:00+01:00",
+        "fin": "2026-12-28T21:00:00+01:00",
         "biais": null,
         "biais_provisoire": null,
         "score": null,
         "variation_pct": null,
         "range": null,
         "structure": null,
-        "composantes": null,
+        "composantes": [],
         "bougies": 0,
         "open": null,
         "high": null,
@@ -124,70 +145,32 @@
     ]
   },
   "prefere": {
-    "phrase": "SENS PRIVILÉGIÉ POUR ASIE : INDISPONIBLE",
-    "session": "Asie",
-    "direction": "ATTENDRE",
-    "base_session": "New York",
-    "base_biais": null,
-    "warnings": [
-      "Zone neutre : éviter de trader"
-    ]
+    "phrase": "SENS PRIVILÉGIÉ POUR LONDRES : VENTE",
+    "session": "Londres",
+    "direction": "VENTE",
+    "base_session": "Asie",
+    "base_biais": "baissière",
+    "warnings": []
   },
   "orderflow": {
-    "signal": "NEUTRE",
-    "conviction": "BASSE",
-    "buy_pct": 54,
-    "sell_pct": 46,
-    "gap": 8,
-    "net_delta": 8.0015,
-    "buy_volume": 48.6073,
-    "sell_volume": 40.6057,
+    "signal": "ACHETEUR",
+    "conviction": "MODÉRÉE",
+    "buy_pct": 57,
+    "sell_pct": 43,
+    "gap": 14,
+    "net_delta": 12.1262,
+    "buy_volume": 49.1598,
+    "sell_volume": 37.0335,
     "bougies": 40,
     "complet": true,
     "candles": [
-      {
-        "t": "2026-12-23T01:00:00Z",
-        "label": "23/12 02h",
-        "buy": 1.4998,
-        "sell": 3.3593,
-        "delta": -1.8594,
-        "cum_delta": -1.8594,
-        "c": 3598.575
-      },
-      {
-        "t": "2026-12-23T02:00:00Z",
-        "label": "23/12 03h",
-        "buy": 2.1864,
-        "sell": 1.2501,
-        "delta": 0.9363,
-        "cum_delta": -0.9231,
-        "c": 3606.855
-      },
-      {
-        "t": "2026-12-23T03:00:00Z",
-        "label": "23/12 04h",
-        "buy": 0.1619,
-        "sell": 2.0528,
-        "delta": -1.8909,
-        "cum_delta": -2.814,
-        "c": 3595.33
-      },
-      {
-        "t": "2026-12-23T04:00:00Z",
-        "label": "23/12 05h",
-        "buy": 0.1376,
-        "sell": 1.6911,
-        "delta": -1.5536,
-        "cum_delta": -4.3676,
-        "c": 3583.568
-      },
       {
         "t": "2026-12-23T05:00:00Z",
         "label": "23/12 06h",
         "buy": 2.0156,
         "sell": 0.5482,
         "delta": 1.4674,
-        "cum_delta": -2.9002,
+        "cum_delta": 1.4674,
         "c": 3596.09
       },
       {
@@ -196,7 +179,7 @@
         "buy": 1.7171,
         "sell": 0.6316,
         "delta": 1.0856,
-        "cum_delta": -1.8146,
+        "cum_delta": 2.553,
         "c": 3594.65
       },
       {
@@ -205,7 +188,7 @@
         "buy": 2.0636,
         "sell": 0.1022,
         "delta": 1.9615,
-        "cum_delta": 0.1468,
+        "cum_delta": 4.5145,
         "c": 3609.985
       },
       {
@@ -214,7 +197,7 @@
         "buy": 1.6621,
         "sell": 0.6359,
         "delta": 1.0262,
-        "cum_delta": 1.173,
+        "cum_delta": 5.5406,
         "c": 3608.245
       },
       {
@@ -223,7 +206,7 @@
         "buy": 0.1229,
         "sell": 2.0324,
         "delta": -1.9094,
-        "cum_delta": -0.7364,
+        "cum_delta": 3.6312,
         "c": 3602.845
       },
       {
@@ -232,7 +215,7 @@
         "buy": 0.9088,
         "sell": 0.5852,
         "delta": 0.3235,
-        "cum_delta": -0.4129,
+        "cum_delta": 3.9547,
         "c": 3606.745
       },
       {
@@ -241,7 +224,7 @@
         "buy": 0.1862,
         "sell": 1.2366,
         "delta": -1.0503,
-        "cum_delta": -1.4632,
+        "cum_delta": 2.9044,
         "c": 3603.035
       },
       {
@@ -250,7 +233,7 @@
         "buy": 0.9524,
         "sell": 0.8581,
         "delta": 0.0944,
-        "cum_delta": -1.3688,
+        "cum_delta": 2.9988,
         "c": 3600.265
       },
       {
@@ -259,7 +242,7 @@
         "buy": 0.227,
         "sell": 3.3498,
         "delta": -3.1227,
-        "cum_delta": -4.4915,
+        "cum_delta": -0.1239,
         "c": 3577.935
       },
       {
@@ -268,7 +251,7 @@
         "buy": 1.7536,
         "sell": 2.5158,
         "delta": -0.7623,
-        "cum_delta": -5.2538,
+        "cum_delta": -0.8862,
         "c": 3582.017
       },
       {
@@ -277,7 +260,7 @@
         "buy": 2.0638,
         "sell": 1.1687,
         "delta": 0.8952,
-        "cum_delta": -4.3586,
+        "cum_delta": 0.009,
         "c": 3578.435
       },
       {
@@ -286,7 +269,7 @@
         "buy": 2.815,
         "sell": 0.0275,
         "delta": 2.7876,
-        "cum_delta": -1.571,
+        "cum_delta": 2.7966,
         "c": 3590.815
       },
       {
@@ -295,7 +278,7 @@
         "buy": 2.4965,
         "sell": 0.1863,
         "delta": 2.3102,
-        "cum_delta": 0.7391,
+        "cum_delta": 5.1067,
         "c": 3610.205
       },
       {
@@ -304,7 +287,7 @@
         "buy": 1.0628,
         "sell": 0.8321,
         "delta": 0.2308,
-        "cum_delta": 0.9699,
+        "cum_delta": 5.3375,
         "c": 3606.405
       },
       {
@@ -313,7 +296,7 @@
         "buy": 1.1189,
         "sell": 0.206,
         "delta": 0.9129,
-        "cum_delta": 1.8828,
+        "cum_delta": 6.2504,
         "c": 3611.095
       },
       {
@@ -322,7 +305,7 @@
         "buy": 1.4967,
         "sell": 0.3928,
         "delta": 1.1038,
-        "cum_delta": 2.9866,
+        "cum_delta": 7.3542,
         "c": 3619.805
       },
       {
@@ -331,7 +314,7 @@
         "buy": 0.1086,
         "sell": 1.1399,
         "delta": -1.0314,
-        "cum_delta": 1.9552,
+        "cum_delta": 6.3228,
         "c": 3616.835
       },
       {
@@ -340,7 +323,7 @@
         "buy": 0.1202,
         "sell": 1.475,
         "delta": -1.3548,
-        "cum_delta": 0.6004,
+        "cum_delta": 4.968,
         "c": 3612.435
       },
       {
@@ -349,7 +332,7 @@
         "buy": 2.7117,
         "sell": 0.7811,
         "delta": 1.9307,
-        "cum_delta": 2.531,
+        "cum_delta": 6.8987,
         "c": 3621.255
       },
       {
@@ -358,7 +341,7 @@
         "buy": 2.879,
         "sell": 0.1115,
         "delta": 2.7676,
-        "cum_delta": 5.2986,
+        "cum_delta": 9.6662,
         "c": 3634.348
       },
       {
@@ -367,7 +350,7 @@
         "buy": 2.1214,
         "sell": 0.3548,
         "delta": 1.7665,
-        "cum_delta": 7.0651,
+        "cum_delta": 11.4327,
         "c": 3635.125
       },
       {
@@ -376,7 +359,7 @@
         "buy": 1.4322,
         "sell": 0.1065,
         "delta": 1.3257,
-        "cum_delta": 8.3908,
+        "cum_delta": 12.7584,
         "c": 3641.175
       },
       {
@@ -385,7 +368,7 @@
         "buy": 1.8807,
         "sell": 0.3617,
         "delta": 1.519,
-        "cum_delta": 9.9097,
+        "cum_delta": 14.2774,
         "c": 3648.635
       },
       {
@@ -394,7 +377,7 @@
         "buy": 1.1324,
         "sell": 1.4433,
         "delta": -0.3108,
-        "cum_delta": 9.5989,
+        "cum_delta": 13.9665,
         "c": 3653.335
       },
       {
@@ -403,7 +386,7 @@
         "buy": 1.4654,
         "sell": 0.1228,
         "delta": 1.3425,
-        "cum_delta": 10.9415,
+        "cum_delta": 15.3091,
         "c": 3656.825
       },
       {
@@ -412,7 +395,7 @@
         "buy": 0.7834,
         "sell": 0.3633,
         "delta": 0.4201,
-        "cum_delta": 11.3616,
+        "cum_delta": 15.7292,
         "c": 3655.775
       },
       {
@@ -421,7 +404,7 @@
         "buy": 0.286,
         "sell": 0.9128,
         "delta": -0.6268,
-        "cum_delta": 10.7347,
+        "cum_delta": 15.1023,
         "c": 3653.865
       },
       {
@@ -430,7 +413,7 @@
         "buy": 0.4215,
         "sell": 0.9396,
         "delta": -0.5181,
-        "cum_delta": 10.2167,
+        "cum_delta": 14.5843,
         "c": 3646.765
       },
       {
@@ -439,7 +422,7 @@
         "buy": 0.1742,
         "sell": 0.9963,
         "delta": -0.8221,
-        "cum_delta": 9.3946,
+        "cum_delta": 13.7622,
         "c": 3642.675
       },
       {
@@ -448,7 +431,7 @@
         "buy": 0.3975,
         "sell": 0.8421,
         "delta": -0.4446,
-        "cum_delta": 8.95,
+        "cum_delta": 13.3176,
         "c": 3638.455
       },
       {
@@ -457,7 +440,7 @@
         "buy": 1.326,
         "sell": 0.9424,
         "delta": 0.3836,
-        "cum_delta": 9.3336,
+        "cum_delta": 13.7012,
         "c": 3643.465
       },
       {
@@ -466,7 +449,7 @@
         "buy": 1.8779,
         "sell": 0.615,
         "delta": 1.263,
-        "cum_delta": 10.5966,
+        "cum_delta": 14.9642,
         "c": 3640.525
       },
       {
@@ -475,7 +458,7 @@
         "buy": 0.2307,
         "sell": 2.3917,
         "delta": -2.1609,
-        "cum_delta": 8.4357,
+        "cum_delta": 12.8033,
         "c": 3634.375
       },
       {
@@ -484,7 +467,7 @@
         "buy": 1.1861,
         "sell": 1.1369,
         "delta": 0.0491,
-        "cum_delta": 8.4848,
+        "cum_delta": 12.8524,
         "c": 3632.995
       },
       {
@@ -493,7 +476,7 @@
         "buy": 0.7213,
         "sell": 1.3789,
         "delta": -0.6575,
-        "cum_delta": 7.8273,
+        "cum_delta": 12.1949,
         "c": 3629.785
       },
       {
@@ -502,21 +485,57 @@
         "buy": 0.7021,
         "sell": 0.5279,
         "delta": 0.1742,
-        "cum_delta": 8.0015,
+        "cum_delta": 12.3692,
         "c": 3635.716
+      },
+      {
+        "t": "2026-12-28T08:00:00Z",
+        "label": "28/12 09h",
+        "buy": 1.6038,
+        "sell": 1.3888,
+        "delta": 0.2149,
+        "cum_delta": 12.5841,
+        "c": 3600.685
+      },
+      {
+        "t": "2026-12-28T10:00:00Z",
+        "label": "28/12 11h",
+        "buy": 0.9829,
+        "sell": 0.7045,
+        "delta": 0.2784,
+        "cum_delta": 12.8624,
+        "c": 3600.885
+      },
+      {
+        "t": "2026-12-28T11:00:00Z",
+        "label": "28/12 12h",
+        "buy": 0.2146,
+        "sell": 1.7151,
+        "delta": -1.5006,
+        "cum_delta": 11.3618,
+        "c": 3596.665
+      },
+      {
+        "t": "2026-12-28T12:00:00Z",
+        "label": "28/12 13h",
+        "buy": 1.737,
+        "sell": 0.9726,
+        "delta": 0.7644,
+        "cum_delta": 12.1262,
+        "c": 3596.77
       }
     ],
-    "heatmap": "Neutre",
-    "heatmap_x_pct": 52.6
+    "heatmap": "Distribution",
+    "heatmap_x_pct": 76.8
   },
   "technicals": {
-    "sma20": 3638.718,
-    "sma100": 3624.281,
-    "rsi14": 53.7,
+    "sma20": 3634.225,
+    "sma100": 3621.812,
+    "rsi14": 34.07,
     "vs_sma20": "en dessous",
-    "vs_sma100": "au-dessus",
-    "tendance": "Neutre",
-    "biais": "NEUTRE"
+    "vs_sma100": "en dessous",
+    "tendance": "Baissière courte",
+    "biais": "BAISSIER"
   },
   "macro": {
     "biais": "BAISSIER",
@@ -528,31 +547,31 @@
         "id": "dxy",
         "nom": "USD (DXY)",
         "etat": "Stable",
-        "detail": "106,06 · +0,01 % / 5 j",
-        "impact": "neutre",
-        "included": true,
-        "score_jour": 1,
-        "score_mois": -1,
-        "source": "Yahoo Finance DX-Y.NYB",
-        "as_of": "2026-12-24",
-        "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
-        "valeur": 106.064,
-        "variation": 0.009424334321857276
-      },
-      {
-        "id": "vix",
-        "nom": "Sentiment de risque",
-        "etat": "Appétit (risk on)",
-        "detail": "14,82 · -27,28 % / 5 j",
+        "detail": "106,36 · +0,06 % / 5 j",
         "impact": "negatif",
         "included": true,
         "score_jour": -1,
         "score_mois": -1,
+        "source": "Yahoo Finance DX-Y.NYB",
+        "as_of": "2026-12-28",
+        "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
+        "valeur": 106.357,
+        "variation": 0.06303635543919694
+      },
+      {
+        "id": "vix",
+        "nom": "Sentiment de risque",
+        "etat": "Stable",
+        "detail": "17,07 · -1,84 % / 5 j",
+        "impact": "neutre",
+        "included": true,
+        "score_jour": 0,
+        "score_mois": 0,
         "source": "Yahoo Finance ^VIX",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "regle": "Jour et mois : VIX ≥ 20 et en hausse → +1 (risk off, positif pour l'or). VIX ≤ 16 et en baisse → −1. Sinon 0. L'impact est le signe de la somme.",
-        "valeur": 14.82,
-        "variation": -27.281647178111275
+        "valeur": 17.07,
+        "variation": -1.8401363200432408
       },
       {
         "id": "reels",
@@ -579,7 +598,7 @@
         "score_jour": 0,
         "score_mois": -1,
         "source": "Yahoo Finance ^TNX",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "regle": "Jour : ±5 pb (hausse du taux nominal = −1 pour l'or). Mois : ±10 pb. Un niveau sans variation n'entre pas dans la moyenne.",
         "valeur": 5.028,
         "variation": 0.0
@@ -617,7 +636,7 @@
       {
         "id": "banques",
         "nom": "Banques centrales",
-        "etat": "En attente : 1-y Loan Prime Rate, 5-y Loan Prime Rate",
+        "etat": "En attente : BOJ Summary of Opinions",
         "detail": "Forex Factory · surprise dovish à l'étranger = −1 (dollar plus ferme), hawkish = +1",
         "impact": "neutre",
         "included": false,
@@ -632,7 +651,7 @@
       {
         "id": "geo",
         "nom": "Géopolitique",
-        "etat": "En attente : dépêches géopolitiques · dépêche : Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces · Le blé Euronext progresse légèrement après l’extension de l’exemption des droits d’exportation par la Russie",
+        "etat": "En attente : dépêches géopolitiques · dépêche : Le pétrole recule malgré les tensions au Moyen-Orient",
         "detail": "Le prix de l'or n'est pas un moteur macro. Le VIX est noté à part. Une dépêche de tension sur 48 h peut inclure ce moteur.",
         "impact": "positif",
         "included": true,
@@ -644,8 +663,7 @@
         "valeur": null,
         "variation": null,
         "news": [
-          "Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces",
-          "Le blé Euronext progresse légèrement après l’extension de l’exemption des droits d’exportation par la Russie"
+          "Le pétrole recule malgré les tensions au Moyen-Orient"
         ]
       }
     ],
@@ -663,229 +681,189 @@
         "id": "biais",
         "nom": "Biais",
         "direction": "BAISSIER",
-        "force": 1
+        "force": 10
       },
       {
         "id": "momentum",
         "nom": "Momentum",
-        "direction": "NEUTRE",
-        "force": 8
+        "direction": "HAUSSIER",
+        "force": 35
       },
       {
         "id": "tendance",
         "nom": "Tendance",
-        "direction": "NEUTRE",
-        "force": 0
+        "direction": "BAISSIER",
+        "force": 60
       },
       {
         "id": "heatmap",
         "nom": "Heatmap",
-        "direction": "NEUTRE",
-        "force": 5,
-        "etat": "Neutre",
-        "x_pct": 52.6
+        "direction": "BAISSIER",
+        "force": 54,
+        "etat": "Distribution",
+        "x_pct": 76.8
       }
     ],
-    "label": "AUCUN",
-    "confiance": 9,
+    "label": "ALIGNEMENT PARTIEL",
+    "confiance": 27,
     "conviction": "FAIBLE",
     "jauge": "FAIBLE",
     "direction": "BAISSIER",
     "force_macro": 14,
-    "moyenne_technique": 3.5,
+    "moyenne_technique": 39.8,
     "macro": "BAISSIER",
     "biais": "BAISSIER",
-    "orderflow": "NEUTRE",
-    "heatmap": "Neutre",
-    "tendance": "NEUTRE"
+    "orderflow": "HAUSSIER",
+    "heatmap": "Distribution",
+    "tendance": "BAISSIER"
   },
   "levels": [
     {
       "nom": "Plus haut 24 h",
       "prix": 3662.36,
-      "distance": 26.64,
-      "distance_pct": 0.73,
+      "distance": 65.59,
+      "distance_pct": 1.82,
       "type": "marche"
     },
     {
       "nom": "Plus bas 24 h",
-      "prix": 3590.38,
-      "distance": -45.34,
-      "distance_pct": -1.25,
+      "prix": 3589.83,
+      "distance": -6.94,
+      "distance_pct": -0.19,
       "type": "marche"
     },
     {
       "nom": "Plus haut 5 jours",
-      "prix": 3712.22,
-      "distance": 76.5,
-      "distance_pct": 2.1,
+      "prix": 3689.98,
+      "distance": 93.21,
+      "distance_pct": 2.59,
       "type": "marche"
     },
     {
       "nom": "Plus bas 5 jours",
       "prix": 3567.7,
-      "distance": -68.02,
-      "distance_pct": -1.87,
+      "distance": -29.07,
+      "distance_pct": -0.81,
       "type": "marche"
     },
     {
       "nom": "Plus haut 20 jours",
       "prix": 3852.18,
-      "distance": 216.47,
-      "distance_pct": 5.95,
+      "distance": 255.41,
+      "distance_pct": 7.1,
       "type": "marche"
     },
     {
       "nom": "Plus bas 20 jours",
-      "prix": 3557.41,
-      "distance": -78.31,
-      "distance_pct": -2.15,
+      "prix": 3567.7,
+      "distance": -29.07,
+      "distance_pct": -0.81,
       "type": "marche"
+    },
+    {
+      "nom": "Asie plus haut",
+      "prix": 3643.22,
+      "distance": 46.45,
+      "distance_pct": 1.29,
+      "type": "seance"
+    },
+    {
+      "nom": "Asie plus bas",
+      "prix": 3622.22,
+      "distance": 25.45,
+      "distance_pct": 0.71,
+      "type": "seance"
+    },
+    {
+      "nom": "Londres plus haut",
+      "prix": 3605.43,
+      "distance": 8.66,
+      "distance_pct": 0.24,
+      "type": "seance"
+    },
+    {
+      "nom": "Londres plus bas",
+      "prix": 3589.83,
+      "distance": -6.94,
+      "distance_pct": -0.19,
+      "type": "seance"
+    },
+    {
+      "nom": "Nombre rond centaine",
+      "prix": 3500.0,
+      "distance": -96.77,
+      "distance_pct": -2.69,
+      "type": "centaine"
+    },
+    {
+      "nom": "Nombre rond cinquantaine",
+      "prix": 3550.0,
+      "distance": -46.77,
+      "distance_pct": -1.3,
+      "type": "cinquantaine"
+    },
+    {
+      "nom": "Nombre rond dizaine",
+      "prix": 3570.0,
+      "distance": -26.77,
+      "distance_pct": -0.74,
+      "type": "dizaine"
+    },
+    {
+      "nom": "Nombre rond dizaine",
+      "prix": 3580.0,
+      "distance": -16.77,
+      "distance_pct": -0.47,
+      "type": "dizaine"
+    },
+    {
+      "nom": "Nombre rond dizaine",
+      "prix": 3590.0,
+      "distance": -6.77,
+      "distance_pct": -0.19,
+      "type": "dizaine"
     },
     {
       "nom": "Nombre rond centaine",
       "prix": 3600.0,
-      "distance": -35.72,
-      "distance_pct": -0.98,
+      "distance": 3.23,
+      "distance_pct": 0.09,
       "type": "centaine"
     },
     {
       "nom": "Nombre rond dizaine",
       "prix": 3610.0,
-      "distance": -25.72,
-      "distance_pct": -0.71,
+      "distance": 13.23,
+      "distance_pct": 0.37,
       "type": "dizaine"
     },
     {
       "nom": "Nombre rond dizaine",
       "prix": 3620.0,
-      "distance": -15.72,
-      "distance_pct": -0.43,
+      "distance": 23.23,
+      "distance_pct": 0.65,
       "type": "dizaine"
     },
     {
       "nom": "Nombre rond dizaine",
       "prix": 3630.0,
-      "distance": -5.72,
-      "distance_pct": -0.16,
+      "distance": 33.23,
+      "distance_pct": 0.92,
       "type": "dizaine"
-    },
-    {
-      "nom": "Nombre rond dizaine",
-      "prix": 3640.0,
-      "distance": 4.28,
-      "distance_pct": 0.12,
-      "type": "dizaine"
-    },
-    {
-      "nom": "Nombre rond cinquantaine",
-      "prix": 3650.0,
-      "distance": 14.28,
-      "distance_pct": 0.39,
-      "type": "cinquantaine"
-    },
-    {
-      "nom": "Nombre rond dizaine",
-      "prix": 3660.0,
-      "distance": 24.28,
-      "distance_pct": 0.67,
-      "type": "dizaine"
-    },
-    {
-      "nom": "Nombre rond dizaine",
-      "prix": 3670.0,
-      "distance": 34.28,
-      "distance_pct": 0.94,
-      "type": "dizaine"
-    },
-    {
-      "nom": "Nombre rond centaine",
-      "prix": 3700.0,
-      "distance": 64.28,
-      "distance_pct": 1.77,
-      "type": "centaine"
     }
   ],
   "niveaux": {
-    "vwap_jour": 3636.69,
+    "vwap_jour": 3604.21,
     "vwap_ny": null,
-    "ouverture": 3625.59,
+    "ouverture": 3639.4,
     "offre": [
       {
-        "prix": 3636.69,
-        "labels": [
-          "VWAP jour"
-        ],
-        "label": "VWAP jour",
-        "distance_pct": 0.03
-      },
-      {
-        "prix": 3650.0,
-        "labels": [
-          "Rond 3650"
-        ],
-        "label": "Rond 3650",
-        "distance_pct": 0.39
-      },
-      {
-        "prix": 3662.36,
-        "labels": [
-          "Haut jour",
-          "Haut veille"
-        ],
-        "label": "Haut jour, Haut veille",
-        "distance_pct": 0.73
-      },
-      {
-        "prix": 3675.0,
-        "labels": [
-          "Rond 3675"
-        ],
-        "label": "Rond 3675",
-        "distance_pct": 1.08
-      },
-      {
-        "prix": 3689.98,
-        "labels": [
-          "Haut semaine"
-        ],
-        "label": "Haut semaine",
-        "distance_pct": 1.49
-      },
-      {
-        "prix": 3700.0,
-        "labels": [
-          "Rond 3700"
-        ],
-        "label": "Rond 3700",
-        "distance_pct": 1.77
-      }
-    ],
-    "demande": [
-      {
-        "prix": 3632.5,
+        "prix": 3597.5,
         "labels": [
           "POC"
         ],
         "label": "POC",
-        "distance_pct": -0.09
-      },
-      {
-        "prix": 3625.0,
-        "labels": [
-          "Rond 3625"
-        ],
-        "label": "Rond 3625",
-        "distance_pct": -0.29
-      },
-      {
-        "prix": 3606.47,
-        "labels": [
-          "Bas jour",
-          "Bas veille"
-        ],
-        "label": "Bas jour, Bas veille",
-        "distance_pct": -0.8
+        "distance_pct": 0.02
       },
       {
         "prix": 3600.0,
@@ -893,7 +871,69 @@
           "Rond 3600"
         ],
         "label": "Rond 3600",
-        "distance_pct": -0.98
+        "distance_pct": 0.09
+      },
+      {
+        "prix": 3604.21,
+        "labels": [
+          "VWAP jour"
+        ],
+        "label": "VWAP jour",
+        "distance_pct": 0.21
+      },
+      {
+        "prix": 3605.43,
+        "labels": [
+          "Haut Londres"
+        ],
+        "label": "Haut Londres",
+        "distance_pct": 0.24
+      },
+      {
+        "prix": 3622.22,
+        "labels": [
+          "Bas Asie"
+        ],
+        "label": "Bas Asie",
+        "distance_pct": 0.71
+      },
+      {
+        "prix": 3625.0,
+        "labels": [
+          "Rond 3625"
+        ],
+        "label": "Rond 3625",
+        "distance_pct": 0.78
+      },
+      {
+        "prix": 3643.22,
+        "labels": [
+          "Haut Asie",
+          "Haut jour",
+          "Haut semaine"
+        ],
+        "label": "Haut Asie, Haut jour, Haut semaine",
+        "distance_pct": 1.29
+      },
+      {
+        "prix": 3650.0,
+        "labels": [
+          "Rond 3650"
+        ],
+        "label": "Rond 3650",
+        "distance_pct": 1.48
+      }
+    ],
+    "demande": [
+      {
+        "prix": 3589.83,
+        "labels": [
+          "Bas Londres",
+          "Bas jour",
+          "Bas semaine"
+        ],
+        "label": "Bas Londres, Bas jour, Bas semaine",
+        "distance_pct": -0.19
       },
       {
         "prix": 3575.0,
@@ -901,183 +941,189 @@
           "Rond 3575"
         ],
         "label": "Rond 3575",
-        "distance_pct": -1.67
+        "distance_pct": -0.61
       },
       {
-        "prix": 3567.7,
+        "prix": 3550.0,
         "labels": [
-          "Bas semaine"
+          "Rond 3550"
         ],
-        "label": "Bas semaine",
-        "distance_pct": -1.87
+        "label": "Rond 3550",
+        "distance_pct": -1.3
+      },
+      {
+        "prix": 3525.0,
+        "labels": [
+          "Rond 3525"
+        ],
+        "label": "Rond 3525",
+        "distance_pct": -2.0
       }
     ],
-    "prix": 3635.72
+    "prix": 3596.77
   },
   "profil": {
-    "poc_bas": 3630,
-    "poc_haut": 3635,
-    "poc": 3632.5,
-    "va_bas": 3620,
-    "va_haut": 3655,
-    "x_pct": 52.6,
-    "etat": "Neutre",
-    "direction": "NEUTRE",
-    "force": 5,
+    "poc_bas": 3595,
+    "poc_haut": 3600,
+    "poc": 3597.5,
+    "va_bas": 3590,
+    "va_haut": 3605,
+    "x_pct": 76.8,
+    "etat": "Distribution",
+    "direction": "BAISSIER",
+    "force": 54,
     "bins": [
+      {
+        "bas": 3585,
+        "haut": 3590,
+        "volume": 0.1178,
+        "poc": false,
+        "va": false
+      },
+      {
+        "bas": 3590,
+        "haut": 3595,
+        "volume": 1.1781,
+        "poc": false,
+        "va": true
+      },
+      {
+        "bas": 3595,
+        "haut": 3600,
+        "volume": 4.4879,
+        "poc": true,
+        "va": true
+      },
+      {
+        "bas": 3600,
+        "haut": 3605,
+        "volume": 3.393,
+        "poc": false,
+        "va": true
+      },
       {
         "bas": 3605,
         "haut": 3610,
-        "volume": 0.764,
-        "poc": false,
-        "va": false
-      },
-      {
-        "bas": 3610,
-        "haut": 3615,
-        "volume": 1.9772,
-        "poc": false,
-        "va": false
-      },
-      {
-        "bas": 3615,
-        "haut": 3620,
-        "volume": 1.6411,
+        "volume": 0.1425,
         "poc": false,
         "va": false
       },
       {
         "bas": 3620,
         "haut": 3625,
-        "volume": 3.2761,
+        "volume": 0.3844,
         "poc": false,
-        "va": true
+        "va": false
       },
       {
         "bas": 3625,
         "haut": 3630,
-        "volume": 2.5445,
+        "volume": 0.7324,
         "poc": false,
         "va": false
       },
       {
         "bas": 3630,
         "haut": 3635,
-        "volume": 7.4982,
-        "poc": true,
-        "va": true
-      },
-      {
-        "bas": 3635,
-        "haut": 3640,
-        "volume": 5.6934,
-        "poc": false,
-        "va": true
-      },
-      {
-        "bas": 3640,
-        "haut": 3645,
-        "volume": 4.3343,
-        "poc": false,
-        "va": true
-      },
-      {
-        "bas": 3645,
-        "haut": 3650,
-        "volume": 4.5854,
-        "poc": false,
-        "va": true
-      },
-      {
-        "bas": 3650,
-        "haut": 3655,
-        "volume": 3.7787,
-        "poc": false,
-        "va": true
-      },
-      {
-        "bas": 3655,
-        "haut": 3660,
-        "volume": 2.5146,
+        "volume": 0.524,
         "poc": false,
         "va": false
       },
       {
-        "bas": 3660,
-        "haut": 3665,
-        "volume": 0.2944,
+        "bas": 3635,
+        "haut": 3640,
+        "volume": 0.3466,
+        "poc": false,
+        "va": false
+      },
+      {
+        "bas": 3640,
+        "haut": 3645,
+        "volume": 0.0261,
         "poc": false,
         "va": false
       }
     ]
   },
-  "gameplan": "Autour du prix, la demande la plus proche est à 3 632,50 $ (-0,09 %, POC) et l'offre la plus proche est à 3 636,69 $ (+0,03 %, VWAP jour). Zone de valeur 3 620,00 $ – 3 655,00 $, POC 3 630,00 $ – 3 635,00 $.\n\nPas de plan directionnel : le sens privilégié est d'attendre, ou la zone d'entrée n'est pas côté prix. On reste à plat tant qu'une clôture horaire ne sort pas de la zone de valeur avec un orderflow qui confirme.",
+  "gameplan": "Autour du prix, la demande la plus proche est à 3 589,83 $ (-0,19 %, Bas Londres, Bas jour, Bas semaine) et l'offre la plus proche est à 3 597,50 $ (+0,02 %, POC). Zone de valeur 3 590,00 $ – 3 605,00 $, POC 3 595,00 $ – 3 600,00 $.\n\nSens privilégié VENTE. Zone d'entrée : le premier paquet d'offre, POC vers 3 597,50 $. Confirmation : rejet du niveau, puis clôture horaire qui repasse sous la zone, avec un signal orderflow VENDEUR (actuellement ACHETEUR). Objectifs : 3 589,83 $, 3 575,00 $, 3 550,00 $. Rester à plat si la clôture horaire revient dans la zone de valeur. Invalidation : clôture horaire au-dessus de 3 600,00 $.",
   "risque": {
-    "ouverture": 3625.59,
-    "dernier": 3635.72,
-    "variation": 10.13,
-    "variation_pct": 0.28,
-    "evenements": [],
-    "gap_weekend": true,
-    "gap_texte": "Week-end : le marché est fermé jusqu'à dimanche 23h00 (Paris). Un gap est possible à la réouverture.",
+    "ouverture": 3639.4,
+    "dernier": 3596.77,
+    "variation": -42.63,
+    "variation_pct": -1.17,
+    "evenements": [
+      {
+        "t": "2026-12-28T15:30+01:00",
+        "heure": "lun. 28 déc. 15:30",
+        "titre": "President Trump Speaks",
+        "pays": "USD",
+        "impact": "moyen",
+        "fort": false
+      },
+      {
+        "t": "2026-12-30T20:00+01:00",
+        "heure": "mer. 30 déc. 20:00",
+        "titre": "FOMC Meeting Minutes",
+        "pays": "USD",
+        "impact": "haut",
+        "fort": true
+      }
+    ],
+    "gap_weekend": false,
+    "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 635,72 $, stable sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 54 % contre vente 46 %, écart 8 pts, conviction BASSE, delta net +8,00. Sens privilégié pour asie : indisponible. Le RSI 14 est à 53,7, le prix est en dessous de la moyenne 20, au-dessus de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction faible (USD (DXY) neutre, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 662,36 $ et le plus bas 3 590,38 $. Dépêches Investing (48 h) : « Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces » ; « Le huard stable alors que les craintes de croissance et le dollar américain freinent les gains la veille de Noël ».",
+  "brief": "L'or spot XAU/USD cote 3 596,77 $, en baisse de 1,07 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est ACHETEUR : achat 57 % contre vente 43 %, écart 14 pts, conviction MODÉRÉE, delta net +12,13. La séance de Asie est baissière. Le sens privilégié pour Londres est la VENTE. Le RSI 14 est à 34,1, le prix est en dessous de la moyenne 20, en dessous de la moyenne 100. Tendance : Baissière courte. Le biais macro est baissier, conviction faible (USD (DXY) négatif, Sentiment de risque neutre, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Sur 24 h, le plus haut est 3 662,36 $ et le plus bas 3 589,83 $. Dépêches Investing (48 h) : « Le dollar monte après des restrictions sur les puces et une frappe américaine à Cuba » ; « Le yen touche brièvement un plus bas de 5 mois après les signaux de la BOJ ».",
   "news": [
     {
-      "titre": "Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces",
-      "lien": "https://fr.investing.com/news/forex-news/le-yuan-chinois-saffaiblit-face-aux-craintes-de-guerre-commerciale-liee-aux-puces-3746206",
+      "titre": "Le dollar monte après des restrictions sur les puces et une frappe américaine à Cuba",
+      "lien": "https://fr.investing.com/news/forex-news/le-yen-atteint-un-plus-bas-de-5-mois-alors-que-la-boj-sinquiete-de-linflation-3746320",
       "source": "Forex",
-      "t": "2026-12-25T09:07+01:00",
-      "heure": "ven. 25 déc. 09:07",
+      "t": "2026-12-28T03:58+01:00",
+      "heure": "lun. 28 déc. 03:58",
+      "ton": 0,
+      "ton_bucket": null
+    },
+    {
+      "titre": "Le yen touche brièvement un plus bas de 5 mois après les signaux de la BOJ",
+      "lien": "https://fr.investing.com/news/forex-news/le-yen-touche-brievement-un-plus-bas-de-5-mois-apres-les-signaux-de-la-boj-3746318",
+      "source": "Forex",
+      "t": "2026-12-28T03:21+01:00",
+      "heure": "lun. 28 déc. 03:21",
+      "ton": 0,
+      "ton_bucket": null
+    },
+    {
+      "titre": "Les prix de l’or reculent sous la pression du dollar et des anticipations de hausse des taux",
+      "lien": "https://fr.investing.com/news/commodities-news/lor-recule-sous-la-pression-des-anticipations-de-hausse-des-taux-et-du-dollar-3746315",
+      "source": "Matières premières",
+      "t": "2026-12-28T02:38+01:00",
+      "heure": "lun. 28 déc. 02:38",
+      "ton": 0,
+      "ton_bucket": null
+    },
+    {
+      "titre": "Le pétrole recule malgré les tensions au Moyen-Orient",
+      "lien": "https://fr.investing.com/news/commodities-news/le-petrole-passe-sous-90-alors-quiran-rejette-les-negociations-3746311",
+      "source": "Matières premières",
+      "t": "2026-12-28T02:10+01:00",
+      "heure": "lun. 28 déc. 02:10",
       "ton": 1,
       "ton_bucket": "geo"
-    },
-    {
-      "titre": "Le huard stable alors que les craintes de croissance et le dollar américain freinent les gains la veille de Noël",
-      "lien": "https://fr.investing.com/news/forex-news/le-huard-stable-alors-que-les-craintes-de-croissance-et-le-dollar-americain-freinent-les-gains-la-veille-de-noel-3746136",
-      "source": "Forex",
-      "t": "2026-12-24T17:20+01:00",
-      "heure": "jeu. 24 déc. 17:20",
-      "ton": 0,
-      "ton_bucket": null
-    },
-    {
-      "titre": "Le blé Euronext progresse légèrement après l’extension de l’exemption des droits d’exportation par la Russie",
-      "lien": "https://fr.investing.com/news/commodities-news/le-ble-euronext-progresse-legerement-apres-lextension-de-lexemption-des-droits-dexportation-par-la-russie-93CH-3746038",
-      "source": "Matières premières",
-      "t": "2026-12-24T14:39+01:00",
-      "heure": "jeu. 24 déc. 14:39",
-      "ton": 1,
-      "ton_bucket": "geo"
-    },
-    {
-      "titre": "Le dollar recule alors que la trêve commerciale sino-américaine soutient le yuan",
-      "lien": "https://fr.investing.com/news/forex-news/devises-asiatiques-en-hausse-face-au-recul-du-dollar-apres-les-donnees-dinflation-us--won-et-yuan-en-tete-3745840",
-      "source": "Forex",
-      "t": "2026-12-24T05:56+01:00",
-      "heure": "jeu. 24 déc. 05:56",
-      "ton": 0,
-      "ton_bucket": null
-    },
-    {
-      "titre": "Les prix de l’or progressent alors que le dollar recule",
-      "lien": "https://fr.investing.com/news/commodities-news/lor-mitige-alors-que-les-donnees-de-depenses-americaines-pesent-sur-les-marches-3745831",
-      "source": "Matières premières",
-      "t": "2026-12-24T04:38+01:00",
-      "heure": "jeu. 24 déc. 04:38",
-      "ton": 0,
-      "ton_bucket": null
     }
   ],
   "alertes": [
     {
       "niveau": "info",
-      "texte": "Marché fermé (week-end)"
+      "texte": "Orderflow ACHETEUR, conviction MODÉRÉE, écart 14 pts."
     },
     {
-      "niveau": "important",
-      "texte": "Orderflow NEUTRE : zone neutre, éviter de trader."
+      "niveau": "attention",
+      "texte": "La séance de référence et l'orderflow ne vont pas dans le même sens."
+    },
+    {
+      "niveau": "attention",
+      "texte": "Divergence entre le biais macro et l'orderflow."
     }
   ],
   "sources": {
@@ -1086,9 +1132,9 @@
     "macro": "Yahoo Finance (DXY, VIX, US 10 ans) et FRED (DFII10, T10YIE, DFF, DGS2). Fed et banques : actual Forex Factory s'il est publié, sinon les séries de taux. Géopolitique : dépêches 48 h. Le prix de l'or n'est pas un moteur macro."
   },
   "fetch": {
-    "telechargees": 0,
-    "echecs": 0,
-    "demandees": 0,
+    "telechargees": 4,
+    "echecs": 1,
+    "demandees": 6,
     "minutes": {
       "fichiers": 2
     }
