@@ -1,20 +1,20 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-28T23:57:09+01:00",
-  "generated_label": "lundi 28 décembre 2026, 23:57",
+  "generated_at": "2026-12-29T00:47:15+01:00",
+  "generated_label": "mardi 29 décembre 2026, 00:47",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
-    "libelle": "Marché ouvert"
+    "libelle": "Marché censé être ouvert, données en retard"
   },
   "price": {
     "last": 3593.425,
     "time": "2026-12-28T22:00+01:00",
     "time_label": "28/12 22:00",
     "en_cours": false,
-    "change_24h": -42.291,
-    "change_24h_pct": -1.163,
+    "change_24h": -28.883,
+    "change_24h_pct": -0.797,
     "change_jour": -45.975,
     "change_jour_pct": -1.263,
     "granularite": "horaire",
@@ -1024,7 +1024,7 @@
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 593,43 $, en baisse de 1,16 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 51 % contre vente 49 %, écart 2 pts, conviction BASSE, delta net +1,26. La séance de New York est baissière. Le sens privilégié pour Asie est la VENTE. Le RSI 14 est à 43,4, le prix est en dessous de la moyenne 20, en dessous de la moyenne 100. Tendance : Baissière. Le biais macro est baissier, conviction modérée (USD (DXY) négatif, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 643,22 $ et le plus bas 3 581,47 $. Dépêches Investing (48 h) : « Le dollar monte après les restrictions sur les puces et une frappe militaire à Cuba » ; « Le yen touche brièvement un plus bas de 5 mois après les signaux de la BOJ ».",
+  "brief": "L'or spot XAU/USD cote 3 593,43 $, en baisse de 0,80 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 51 % contre vente 49 %, écart 2 pts, conviction BASSE, delta net +1,26. La séance de New York est baissière. Le sens privilégié pour Asie est la VENTE. Le RSI 14 est à 43,4, le prix est en dessous de la moyenne 20, en dessous de la moyenne 100. Tendance : Baissière. Le biais macro est baissier, conviction modérée (USD (DXY) négatif, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 643,22 $ et le plus bas 3 581,47 $. Dépêches Investing (48 h) : « Le dollar monte après les restrictions sur les puces et une frappe militaire à Cuba » ; « Le yen touche brièvement un plus bas de 5 mois après les signaux de la BOJ ».",
   "news": [
     {
       "titre": "Le dollar monte après les restrictions sur les puces et une frappe militaire à Cuba",
@@ -1065,6 +1065,10 @@
   ],
   "alertes": [
     {
+      "niveau": "attention",
+      "texte": "Marché censé être ouvert, données en retard."
+    },
+    {
       "niveau": "important",
       "texte": "Orderflow NEUTRE : zone neutre, éviter de trader."
     }
@@ -1076,10 +1080,10 @@
   },
   "fetch": {
     "telechargees": 0,
-    "echecs": 1,
+    "echecs": 0,
     "demandees": 6,
     "minutes": {
-      "fichiers": 2
+      "fichiers": 3
     }
   },
   "notifications": {
