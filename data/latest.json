@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-29T03:04:50+01:00",
-  "generated_label": "mardi 29 décembre 2026, 03:04",
+  "generated_at": "2026-12-29T03:36:18+01:00",
+  "generated_label": "mardi 29 décembre 2026, 03:36",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
@@ -26,14 +26,14 @@
     "conviction": "FAIBLE"
   },
   "confidence": {
-    "score": 16,
+    "score": 13,
     "label": "FAIBLE",
     "conviction": "FAIBLE",
     "direction": "HAUSSIER",
     "parts": [
       {
         "label": "Force macro (moteurs avec donnée, jour et mois)",
-        "points": 21,
+        "points": 14,
         "actif": true
       },
       {
@@ -43,13 +43,13 @@
       },
       {
         "label": "Confiance = 0,5 × macro + 0,5 × moyenne technique",
-        "points": 16,
+        "points": 13,
         "actif": true
       }
     ]
   },
   "jauge": {
-    "score": 16,
+    "score": 13,
     "label": "FAIBLE",
     "conviction": "FAIBLE",
     "direction": "HAUSSIER"
@@ -520,24 +520,24 @@
   },
   "macro": {
     "biais": "BAISSIER",
-    "conviction": "MODÉRÉE",
-    "force": 21,
+    "conviction": "FAIBLE",
+    "force": 14,
     "derniere_mise_a_jour_manuelle": null,
     "drivers": [
       {
         "id": "dxy",
         "nom": "USD (DXY)",
         "etat": "Stable",
-        "detail": "106,36 · +0,07 % / 5 j",
+        "detail": "106,40 · +0,23 % / 5 j",
         "impact": "negatif",
         "included": true,
-        "score_jour": -1,
+        "score_jour": 0,
         "score_mois": -1,
         "source": "Yahoo Finance DX-Y.NYB",
         "as_of": "2026-12-29",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
-        "valeur": 106.361,
-        "variation": 0.06679757728503379
+        "valeur": 106.399,
+        "variation": 0.22513037381444706
       },
       {
         "id": "vix",
@@ -658,7 +658,7 @@
         "id": "macro",
         "nom": "Macro",
         "direction": "BAISSIER",
-        "force": 21
+        "force": 14
       },
       {
         "id": "biais",
@@ -688,11 +688,11 @@
       }
     ],
     "label": "AUCUN",
-    "confiance": 16,
+    "confiance": 13,
     "conviction": "FAIBLE",
     "jauge": "FAIBLE",
     "direction": "HAUSSIER",
-    "force_macro": 21,
+    "force_macro": 14,
     "moyenne_technique": 11.5,
     "macro": "BAISSIER",
     "biais": "HAUSSIER",
@@ -1055,7 +1055,7 @@
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 605,52 $, en hausse de 0,35 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 47 % contre vente 53 %, écart 6 pts, conviction BASSE, delta net -5,65. La séance de New York est baissière. Le sens privilégié pour Asie est la VENTE. Le RSI 14 est à 51,6, le prix est au-dessus de la moyenne 20, en dessous de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction modérée (USD (DXY) négatif, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 642,95 $ et le plus bas 3 581,47 $. Dépêches Investing (48 h) : « L’or progresse malgré les risques géopolitiques, mais les paris sur la Fed limitent les gains » ; « Le pétrole se stabilise, les tensions autour d’Ormuz persistent et les négociations avec l’Iran piétinent ».",
+  "brief": "L'or spot XAU/USD cote 3 605,52 $, en hausse de 0,35 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 47 % contre vente 53 %, écart 6 pts, conviction BASSE, delta net -5,65. La séance de New York est baissière. Le sens privilégié pour Asie est la VENTE. Le RSI 14 est à 51,6, le prix est au-dessus de la moyenne 20, en dessous de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction faible (USD (DXY) négatif, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 642,95 $ et le plus bas 3 581,47 $. Dépêches Investing (48 h) : « L’or progresse malgré les risques géopolitiques, mais les paris sur la Fed limitent les gains » ; « Le pétrole se stabilise, les tensions autour d’Ormuz persistent et les négociations avec l’Iran piétinent ».",
   "news": [
     {
       "titre": "L’or progresse malgré les risques géopolitiques, mais les paris sur la Fed limitent les gains",
@@ -1124,8 +1124,8 @@
     "macro": "Yahoo Finance (DXY, VIX, US 10 ans) et FRED (DFII10, T10YIE, DFF, DGS2). Fed et banques : actual Forex Factory s'il est publié, sinon les séries de taux. Géopolitique : dépêches 48 h. Le prix de l'or n'est pas un moteur macro."
   },
   "fetch": {
-    "telechargees": 2,
-    "echecs": 1,
+    "telechargees": 0,
+    "echecs": 0,
     "demandees": 6,
     "minutes": {
       "fichiers": 2
