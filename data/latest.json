@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-29T22:08:57+01:00",
-  "generated_label": "mardi 29 décembre 2026, 22:08",
+  "generated_at": "2026-12-29T22:29:25+01:00",
+  "generated_label": "mardi 29 décembre 2026, 22:29",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": false,
@@ -23,17 +23,17 @@
   "banner": {
     "direction": "BAISSIER",
     "titre": "BAISSIER — pression vendeuse dominante",
-    "conviction": "FAIBLE"
+    "conviction": "MODÉRÉE"
   },
   "confidence": {
-    "score": 47,
-    "label": "FAIBLE",
-    "conviction": "FAIBLE",
+    "score": 51,
+    "label": "FORTE",
+    "conviction": "MODÉRÉE",
     "direction": "BAISSIER",
     "parts": [
       {
         "label": "Force macro (moteurs avec donnée, jour et mois)",
-        "points": 21,
+        "points": 29,
         "actif": true
       },
       {
@@ -43,15 +43,15 @@
       },
       {
         "label": "Confiance = 0,5 × macro + 0,5 × moyenne technique",
-        "points": 47,
+        "points": 51,
         "actif": true
       }
     ]
   },
   "jauge": {
-    "score": 47,
-    "label": "FAIBLE",
-    "conviction": "FAIBLE",
+    "score": 51,
+    "label": "FORTE",
+    "conviction": "MODÉRÉE",
     "direction": "BAISSIER"
   },
   "sessions": {
@@ -584,14 +584,14 @@
   "macro": {
     "biais": "BAISSIER",
     "conviction": "MODÉRÉE",
-    "force": 21,
+    "force": 29,
     "derniere_mise_a_jour_manuelle": null,
     "drivers": [
       {
         "id": "dxy",
         "nom": "USD (DXY)",
         "etat": "En hausse",
-        "detail": "106,81 · +0,61 % / 5 j",
+        "detail": "106,78 · +0,59 % / 5 j",
         "impact": "negatif",
         "included": true,
         "score_jour": -1,
@@ -599,14 +599,14 @@
         "source": "Yahoo Finance DX-Y.NYB",
         "as_of": "2026-12-29",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
-        "valeur": 106.806,
-        "variation": 0.6085117478010872
+        "valeur": 106.782,
+        "variation": 0.5859024087210818
       },
       {
         "id": "vix",
         "nom": "Sentiment de risque",
         "etat": "Appétit (risk on)",
-        "detail": "15,57 · -8,41 % / 5 j",
+        "detail": "15,54 · -8,59 % / 5 j",
         "impact": "negatif",
         "included": true,
         "score_jour": 0,
@@ -614,23 +614,23 @@
         "source": "Yahoo Finance ^VIX",
         "as_of": "2026-12-29",
         "regle": "Jour et mois : VIX ≥ 20 et en hausse → +1 (risk off, positif pour l'or). VIX ≤ 16 et en baisse → −1. Sinon 0. L'impact est le signe de la somme.",
-        "valeur": 15.57,
-        "variation": -8.411766501034007
+        "valeur": 15.54,
+        "variation": -8.588235518511604
       },
       {
         "id": "reels",
         "nom": "Taux réels US 10 ans",
         "etat": "Stable",
-        "detail": "2,87 % · +1 pb · nominal 5,06 %",
-        "impact": "neutre",
+        "detail": "2,87 % · +3 pb · nominal 5,06 %",
+        "impact": "negatif",
         "included": true,
         "score_jour": 0,
-        "score_mois": 0,
+        "score_mois": -1,
         "source": "FRED DFII10 + Yahoo ^TNX",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "regle": "Jour : ±5 pb (baisse des taux réels = +1). Mois : ±10 pb. L'impact est le signe de la somme.",
         "valeur": 2.87,
-        "variation": 0.010000000000000231
+        "variation": 0.03000000000000025
       },
       {
         "id": "nominaux",
@@ -657,7 +657,7 @@
         "score_jour": 0.0,
         "score_mois": -1.0,
         "source": "Forex Factory + FRED DFF + DGS2",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "regle": "Jour : actual FOMC s'il est publié (hausse = −1, baisse = +1), sinon variation du Fed funds au-delà de 1 pb, et le US 2 ans au-delà de 5 pb. Mois : Fed funds ±1 pb et US 2 ans ±10 pb. Hausse des taux = −1. Sans actual et sans série : exclu, impact neutre.",
         "valeur": 4.14,
         "variation": null
@@ -721,7 +721,7 @@
         "id": "macro",
         "nom": "Macro",
         "direction": "BAISSIER",
-        "force": 21
+        "force": 29
       },
       {
         "id": "biais",
@@ -751,11 +751,11 @@
       }
     ],
     "label": "ALIGNEMENT TOTAL",
-    "confiance": 47,
-    "conviction": "FAIBLE",
-    "jauge": "FAIBLE",
+    "confiance": 51,
+    "conviction": "MODÉRÉE",
+    "jauge": "FORTE",
     "direction": "BAISSIER",
-    "force_macro": 21,
+    "force_macro": 29,
     "moyenne_technique": 73.5,
     "macro": "BAISSIER",
     "biais": "BAISSIER",
@@ -1235,7 +1235,7 @@
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 541,45 $, en baisse de 1,45 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est VENDEUR : achat 45 % contre vente 55 %, écart 10 pts, conviction MODÉRÉE, delta net -11,88. La séance de New York est baissière. Le sens privilégié pour Asie est la VENTE. Le RSI 14 est à 20,9, le prix est en dessous de la moyenne 20, en dessous de la moyenne 100. Tendance : Baissière. Le biais macro est baissier, conviction modérée (USD (DXY) négatif, Sentiment de risque négatif, Taux réels US 10 ans neutre, Taux US 10 ans négatif). RSI en survente (< 30) : extrême, prudence. Sur 24 h, le plus haut est 3 623,89 $ et le plus bas 3 537,30 $. Dépêches Investing (48 h) : « Le blé Euronext progresse alors que l’euro touche un plus bas de 21 mois face au dollar » ; « La livre sterling progresse légèrement, freinée par la Fed et les tensions géopolitiques ».",
+  "brief": "L'or spot XAU/USD cote 3 541,45 $, en baisse de 1,45 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est VENDEUR : achat 45 % contre vente 55 %, écart 10 pts, conviction MODÉRÉE, delta net -11,88. La séance de New York est baissière. Le sens privilégié pour Asie est la VENTE. Le RSI 14 est à 20,9, le prix est en dessous de la moyenne 20, en dessous de la moyenne 100. Tendance : Baissière. Le biais macro est baissier, conviction modérée (USD (DXY) négatif, Sentiment de risque négatif, Taux réels US 10 ans négatif, Taux US 10 ans négatif). RSI en survente (< 30) : extrême, prudence. Sur 24 h, le plus haut est 3 623,89 $ et le plus bas 3 537,30 $. Dépêches Investing (48 h) : « Le blé Euronext progresse alors que l’euro touche un plus bas de 21 mois face au dollar » ; « La livre sterling progresse légèrement, freinée par la Fed et les tensions géopolitiques ».",
   "news": [
     {
       "titre": "Le blé Euronext progresse alors que l’euro touche un plus bas de 21 mois face au dollar",
@@ -1325,7 +1325,7 @@
     },
     {
       "niveau": "attention",
-      "texte": "DXY en mouvement de +0,61 % sur 5 séances."
+      "texte": "DXY en mouvement de +0,59 % sur 5 séances."
     }
   ],
   "sources": {
@@ -1334,8 +1334,8 @@
     "macro": "Yahoo Finance (DXY, VIX, US 10 ans) et FRED (DFII10, T10YIE, DFF, DGS2). Fed et banques : actual Forex Factory s'il est publié, sinon les séries de taux. Géopolitique : dépêches 48 h. Le prix de l'or n'est pas un moteur macro."
   },
   "fetch": {
-    "telechargees": 1,
-    "echecs": 0,
+    "telechargees": 0,
+    "echecs": 1,
     "demandees": 6,
     "minutes": {
       "fichiers": 2
