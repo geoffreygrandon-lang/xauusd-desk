@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2026-12-31T22:00:23+01:00",
-  "generated_label": "jeudi 31 décembre 2026, 22:00",
+  "generated_at": "2026-12-31T22:31:41+01:00",
+  "generated_label": "jeudi 31 décembre 2026, 22:31",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": false,
@@ -26,14 +26,14 @@
     "conviction": "FAIBLE"
   },
   "confidence": {
-    "score": 23,
+    "score": 21,
     "label": "FAIBLE",
     "conviction": "FAIBLE",
     "direction": "NEUTRE",
     "parts": [
       {
         "label": "Force macro (moteurs avec donnée, jour et mois)",
-        "points": 29,
+        "points": 25,
         "actif": true
       },
       {
@@ -43,13 +43,13 @@
       },
       {
         "label": "Confiance = 0,5 × macro + 0,5 × moyenne technique",
-        "points": 23,
+        "points": 21,
         "actif": true
       }
     ]
   },
   "jauge": {
-    "score": 23,
+    "score": 21,
     "label": "FAIBLE",
     "conviction": "FAIBLE",
     "direction": "NEUTRE"
@@ -584,14 +584,14 @@
   "macro": {
     "biais": "BAISSIER",
     "conviction": "MODÉRÉE",
-    "force": 29,
+    "force": 25,
     "derniere_mise_a_jour_manuelle": null,
     "drivers": [
       {
         "id": "dxy",
         "nom": "USD (DXY)",
         "etat": "En hausse",
-        "detail": "107,47 · +1,03 % / 5 j",
+        "detail": "107,48 · +1,04 % / 5 j",
         "impact": "negatif",
         "included": true,
         "score_jour": -1,
@@ -599,14 +599,14 @@
         "source": "Yahoo Finance DX-Y.NYB",
         "as_of": "2026-12-31",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
-        "valeur": 107.467,
-        "variation": 1.0313059074406785
+        "valeur": 107.479,
+        "variation": 1.042581086432352
       },
       {
         "id": "vix",
         "nom": "Sentiment de risque",
         "etat": "Stable",
-        "detail": "17,92 · +14,29 % / 5 j",
+        "detail": "17,69 · +12,82 % / 5 j",
         "impact": "neutre",
         "included": true,
         "score_jour": 0,
@@ -614,23 +614,23 @@
         "source": "Yahoo Finance ^VIX",
         "as_of": "2026-12-31",
         "regle": "Jour et mois : VIX ≥ 20 et en hausse → +1 (risk off, positif pour l'or). VIX ≤ 16 et en baisse → −1. Sinon 0. L'impact est le signe de la somme.",
-        "valeur": 17.92,
-        "variation": 14.285712547969572
+        "valeur": 17.69,
+        "variation": 12.818878761235474
       },
       {
         "id": "reels",
         "nom": "Taux réels US 10 ans",
         "etat": "Stable",
-        "detail": "2,89 % · +2 pb · nominal 5,20 %",
+        "detail": "2,90 % · +4 pb · nominal 5,20 %",
         "impact": "negatif",
         "included": true,
         "score_jour": 0,
         "score_mois": -1,
         "source": "FRED DFII10 + Yahoo ^TNX",
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "regle": "Jour : ±5 pb (baisse des taux réels = +1). Mois : ±10 pb. L'impact est le signe de la somme.",
-        "valeur": 2.89,
-        "variation": 0.020000000000000018
+        "valeur": 2.9,
+        "variation": 0.040000000000000036
       },
       {
         "id": "nominaux",
@@ -650,14 +650,14 @@
       {
         "id": "fed",
         "nom": "Fed",
-        "etat": "Fed funds 4,14 % · US 2 ans 4,85 % · En attente : FOMC Meeting Minutes mer. 30 déc. 20:00",
-        "detail": "Fed funds 4,14 % · US 2 ans 4,85 % · Forex Factory + FRED DFF/DGS2",
+        "etat": "Fed funds 4,14 % · US 2 ans 4,83 % · En attente : FOMC Meeting Minutes mer. 30 déc. 20:00",
+        "detail": "Fed funds 4,14 % · US 2 ans 4,83 % · Forex Factory + FRED DFF/DGS2",
         "impact": "negatif",
         "included": true,
         "score_jour": 0.0,
-        "score_mois": -1.0,
+        "score_mois": -0.5,
         "source": "Forex Factory + FRED DFF + DGS2",
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "regle": "Jour : actual FOMC s'il est publié (hausse = −1, baisse = +1), sinon variation du Fed funds au-delà de 1 pb, et le US 2 ans au-delà de 5 pb. Mois : Fed funds ±1 pb et US 2 ans ±10 pb. Hausse des taux = −1. Sans actual et sans série : exclu, impact neutre.",
         "valeur": 4.14,
         "variation": null
@@ -719,7 +719,7 @@
         "id": "macro",
         "nom": "Macro",
         "direction": "BAISSIER",
-        "force": 29
+        "force": 25
       },
       {
         "id": "biais",
@@ -749,11 +749,11 @@
       }
     ],
     "label": "AUCUN",
-    "confiance": 23,
+    "confiance": 21,
     "conviction": "FAIBLE",
     "jauge": "FAIBLE",
     "direction": "NEUTRE",
-    "force_macro": 29,
+    "force_macro": 25,
     "moyenne_technique": 17.5,
     "macro": "BAISSIER",
     "biais": "NEUTRE",
@@ -1203,7 +1203,7 @@
       "ton_bucket": null
     },
     {
-      "titre": "Le dollar clôture sa meilleure année depuis 2015 face à l’euro et à la livre",
+      "titre": "Le dollar clôture sa meilleure année depuis 2014 face à l’euro et la livre",
       "lien": "https://fr.investing.com/news/forex-news/les-devises-asiatiques-mitigees-alors-que-le-dollar-vise-sa-meilleure-annee-depuis-2015-3748304",
       "source": "Forex",
       "t": "2026-12-31T06:05+01:00",
@@ -1277,7 +1277,7 @@
     },
     {
       "niveau": "attention",
-      "texte": "DXY en mouvement de +1,03 % sur 5 séances."
+      "texte": "DXY en mouvement de +1,04 % sur 5 séances."
     }
   ],
   "sources": {
@@ -1286,8 +1286,8 @@
     "macro": "Yahoo Finance (DXY, VIX, US 10 ans) et FRED (DFII10, T10YIE, DFF, DGS2). Fed et banques : actual Forex Factory s'il est publié, sinon les séries de taux. Géopolitique : dépêches 48 h. Le prix de l'or n'est pas un moteur macro."
   },
   "fetch": {
-    "telechargees": 1,
-    "echecs": 0,
+    "telechargees": 0,
+    "echecs": 1,
     "demandees": 6,
     "minutes": {
       "fichiers": 2
