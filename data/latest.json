@@ -1,12 +1,12 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2027-01-01T21:27:16+01:00",
-  "generated_label": "vendredi 1 janvier 2027, 21:27",
+  "generated_at": "2027-01-01T22:15:48+01:00",
+  "generated_label": "vendredi 1 janvier 2027, 22:15",
   "timezone": "Europe/Paris",
   "market": {
-    "ouvert": true,
-    "libelle": "Marché censé être ouvert, données en retard"
+    "ouvert": false,
+    "libelle": "Pause quotidienne (vers 22:00–23:00 heure de Paris)"
   },
   "price": {
     "last": 3577.098,
@@ -1037,8 +1037,8 @@
     "variation": 50.81,
     "variation_pct": 1.44,
     "evenements": [],
-    "gap_weekend": false,
-    "gap_texte": null,
+    "gap_weekend": true,
+    "gap_texte": "Week-end : le marché est fermé jusqu'à dimanche 23h00 (Paris). Un gap est possible à la réouverture.",
     "calendrier_ok": true
   },
   "brief": "L'or spot XAU/USD cote 3 577,10 $, en hausse de 0,17 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 47 % contre vente 53 %, écart 6 pts, conviction BASSE, delta net -5,51. Sens privilégié pour asie : indisponible. Le RSI 14 est à 54,6, le prix est au-dessus de la moyenne 20, en dessous de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction modérée (USD (DXY) négatif, Sentiment de risque neutre, Taux réels US 10 ans négatif, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 593,84 $ et le plus bas 3 508,80 $. Dépêches Investing (48 h) : « Le dollar canadien clôture 2026 en baisse d’environ 5% sur l’année » ; « L’avenir du dollar en tant que principale monnaie mondiale ».",
@@ -1109,8 +1109,8 @@
   ],
   "alertes": [
     {
-      "niveau": "attention",
-      "texte": "Marché censé être ouvert, données en retard."
+      "niveau": "info",
+      "texte": "Pause quotidienne (vers 22:00–23:00 heure de Paris)"
     },
     {
       "niveau": "important",
