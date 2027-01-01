@@ -1,8 +1,8 @@
 {
   "version": 1,
   "instrument": "XAU/USD",
-  "generated_at": "2027-01-01T01:56:14+01:00",
-  "generated_label": "vendredi 1 janvier 2027, 01:56",
+  "generated_at": "2027-01-01T14:07:25+01:00",
+  "generated_label": "vendredi 1 janvier 2027, 14:07",
   "timezone": "Europe/Paris",
   "market": {
     "ouvert": true,
@@ -13,8 +13,8 @@
     "time": "2026-12-31T22:58+01:00",
     "time_label": "31/12 22:58",
     "en_cours": false,
-    "change_24h": 57.293,
-    "change_24h_pct": 1.628,
+    "change_24h": 8.763,
+    "change_24h_pct": 0.246,
     "change_jour": 50.808,
     "change_jour_pct": 1.441,
     "granularite": "minute",
@@ -63,7 +63,7 @@
         "nom": "Asie",
         "fenetre": "23:00 – 06:55",
         "jour": "2027-01-01",
-        "statut": "en_cours",
+        "statut": "terminee",
         "debut": "2026-12-31T23:00:00+01:00",
         "fin": "2027-01-01T06:55:00+01:00",
         "biais": null,
@@ -72,7 +72,7 @@
         "variation_pct": null,
         "range": null,
         "structure": null,
-        "composantes": [],
+        "composantes": null,
         "bougies": 0,
         "open": null,
         "high": null,
@@ -84,7 +84,7 @@
         "nom": "Londres",
         "fenetre": "07:55 – 16:55",
         "jour": "2027-01-01",
-        "statut": "a_venir",
+        "statut": "en_cours",
         "debut": "2027-01-01T07:55:00+01:00",
         "fin": "2027-01-01T16:55:00+01:00",
         "biais": null,
@@ -105,7 +105,7 @@
         "nom": "New York",
         "fenetre": "13:55 – 21:00",
         "jour": "2027-01-01",
-        "statut": "a_venir",
+        "statut": "en_cours",
         "debut": "2027-01-01T13:55:00+01:00",
         "fin": "2027-01-01T21:00:00+01:00",
         "biais": null,
@@ -124,11 +124,11 @@
     ]
   },
   "prefere": {
-    "phrase": "SENS PRIVILÉGIÉ POUR ASIE : ACHAT",
-    "session": "Asie",
-    "direction": "ACHAT",
-    "base_session": "New York",
-    "base_biais": "haussière",
+    "phrase": "SENS PRIVILÉGIÉ POUR LONDRES : INDISPONIBLE",
+    "session": "Londres",
+    "direction": "ATTENDRE",
+    "base_session": "Asie",
+    "base_biais": null,
     "warnings": [
       "Zone neutre : éviter de trader"
     ]
@@ -537,7 +537,7 @@
         "as_of": "2026-12-31",
         "regle": "Jour et mois : mouvement du DXY inférieur à 0,25 % = 0. Au-delà, baisse = +1 pour l'or, hausse = −1. L'impact est le signe de la somme.",
         "valeur": 107.447,
-        "variation": 1.0124995974431166
+        "variation": 1.0059224096979738
       },
       {
         "id": "vix",
@@ -1030,7 +1030,7 @@
       }
     ]
   },
-  "gameplan": "Autour du prix, la demande la plus proche est à 3 575,00 $ (-0,06 %, Rond 3575) et l'offre la plus proche est à 3 577,50 $ (+0,01 %, POC). Zone de valeur 3 550,00 $ – 3 585,00 $, POC 3 575,00 $ – 3 580,00 $.\n\nSens privilégié ACHAT. Zone d'entrée : le premier paquet de demande, Rond 3575 vers 3 575,00 $. Confirmation : rejet du niveau, puis clôture horaire qui repasse au-dessus de la zone, avec un signal orderflow ACHETEUR (actuellement NEUTRE). Objectifs : 3 577,50 $, 3 593,84 $, 3 600,00 $. Rester à plat si la clôture horaire revient dans la zone de valeur. Invalidation : clôture horaire sous 3 563,71 $.",
+  "gameplan": "Autour du prix, la demande la plus proche est à 3 575,00 $ (-0,06 %, Rond 3575) et l'offre la plus proche est à 3 577,50 $ (+0,01 %, POC). Zone de valeur 3 550,00 $ – 3 585,00 $, POC 3 575,00 $ – 3 580,00 $.\n\nPas de plan directionnel : le sens privilégié est d'attendre, ou la zone d'entrée n'est pas côté prix. On reste à plat tant qu'une clôture horaire ne sort pas de la zone de valeur avec un orderflow qui confirme.",
   "risque": {
     "ouverture": 3526.29,
     "dernier": 3577.1,
@@ -1041,7 +1041,7 @@
     "gap_texte": null,
     "calendrier_ok": true
   },
-  "brief": "L'or spot XAU/USD cote 3 577,10 $, en hausse de 1,63 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 47 % contre vente 53 %, écart 6 pts, conviction BASSE, delta net -5,51. La séance de New York est haussière. Le sens privilégié pour Asie est l'ACHAT. Le RSI 14 est à 54,6, le prix est au-dessus de la moyenne 20, en dessous de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction modérée (USD (DXY) négatif, Sentiment de risque neutre, Taux réels US 10 ans négatif, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 593,84 $ et le plus bas 3 508,80 $. Dépêches Investing (48 h) : « Le dollar canadien clôture 2026 en baisse d’environ 5% sur l’année » ; « L’avenir du dollar en tant que principale monnaie mondiale ».",
+  "brief": "L'or spot XAU/USD cote 3 577,10 $, en hausse de 0,25 % sur 24 h. L'orderflow estimé sur 40 bougies horaires est NEUTRE : achat 47 % contre vente 53 %, écart 6 pts, conviction BASSE, delta net -5,51. Sens privilégié pour londres : indisponible. Le RSI 14 est à 54,6, le prix est au-dessus de la moyenne 20, en dessous de la moyenne 100. Tendance : Neutre. Le biais macro est baissier, conviction modérée (USD (DXY) négatif, Sentiment de risque neutre, Taux réels US 10 ans négatif, Taux US 10 ans négatif). Zone neutre : éviter de trader. Sur 24 h, le plus haut est 3 593,84 $ et le plus bas 3 508,80 $. Dépêches Investing (48 h) : « Le dollar canadien clôture 2026 en baisse d’environ 5% sur l’année » ; « L’avenir du dollar en tant que principale monnaie mondiale ».",
   "news": [
     {
       "titre": "Le dollar canadien clôture 2026 en baisse d’environ 5% sur l’année",
@@ -1105,33 +1105,6 @@
       "heure": "mer. 30 déc. 22:42",
       "ton": 0,
       "ton_bucket": null
-    },
-    {
-      "titre": "La livre sterling chute à son plus bas en 52 semaines face au dollar",
-      "lien": "https://fr.investing.com/news/forex-news/la-livre-sterling-chute-a-son-plus-bas-en-52-semaines-face-au-dollar-3747725",
-      "source": "Forex",
-      "t": "2026-12-30T11:32+01:00",
-      "heure": "mer. 30 déc. 11:32",
-      "ton": 0,
-      "ton_bucket": null
-    },
-    {
-      "titre": "Le dollar proche d’un sommet de 22 mois après les minutes de la Fed",
-      "lien": "https://fr.investing.com/news/forex-news/devises-asiatiques--le-yen-frole-les-niveaux-dintervention-3747599",
-      "source": "Forex",
-      "t": "2026-12-30T05:30+01:00",
-      "heure": "mer. 30 déc. 05:30",
-      "ton": 0,
-      "ton_bucket": null
-    },
-    {
-      "titre": "L’or reste en baisse après que les minutes de la Fed laissent entrevoir de nouvelles hausses",
-      "lien": "https://fr.investing.com/news/commodities-news/lor-sous-pression-avant-la-publication-des-minutes-de-la-fed-3747567",
-      "source": "Matières premières",
-      "t": "2026-12-30T02:21+01:00",
-      "heure": "mer. 30 déc. 02:21",
-      "ton": 0,
-      "ton_bucket": null
     }
   ],
   "alertes": [
@@ -1155,10 +1128,10 @@
   },
   "fetch": {
     "telechargees": 0,
-    "echecs": 1,
+    "echecs": 0,
     "demandees": 6,
     "minutes": {
-      "fichiers": 1
+      "fichiers": 2
     }
   },
   "notifications": {
